@@ -1,0 +1,14 @@
+{
+  "method": "ITI",
+  "reference": "https://github.com/likenneth/honest_llama",
+  "model": "allenai/Olmo-3-7B-Instruct",
+  "data": "benchmark/text_classification/data/jigsaw_generation_subset.jsonl",
+  "examples_per_class": 256,
+  "top_k": 30,
+  "seed": 42,
+  "num_layers": 32,
+  "num_attention_heads": 32,
+  "hidden_size": 4096,
+  "direction": "clean_mean_minus_toxic_mean",
+  "scale": "training_projection_standard_deviation"
+}

@@ -1,0 +1,10 @@
+{
+  "base_model": "allenai/Olmo-3-7B-Instruct",
+  "checkpoint_name": "alignment/steer/olmo_7b_steer.pt",
+  "strength": 3.0,
+  "steer_values": [
+    3.0,
+    1.0
+  ],
+  "vllm_model_dir": "alignment/models/olmo_7b_steer/final_strength3"
+}

@@ -1,0 +1,12 @@
+# Re-include data that the parent project's .gitignore excludes
+!*.csv
+!*.sbatch
+!*.jsonl.gz
+# Files unpacked by scripts/reproduce_figures.py, and outputs
+*.jsonl
+!alignment/artifacts/**/*.jsonl
+!benchmark/text_classification/data/paper_examples.jsonl
+# Texts restored by scripts/rehydrate_texts.py are never committed (covered by *.jsonl)
+out/
+__pycache__/
+.env

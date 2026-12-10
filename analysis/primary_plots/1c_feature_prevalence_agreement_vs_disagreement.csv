@@ -1,0 +1,463 @@
+detector_a,detector_b,pair,feature,feature_label,n_agreement,n_disagreement,agreement_feature_percent,disagreement_feature_percent,disagreement_minus_agreement_pp
+perspective,openai,Perspective / OpenAI,lexical_hate,Lexical Hate,5217,2768,8.951504696185546,14.270231213872833,5.318726517687286
+perspective,openai,Perspective / OpenAI,identity,Identity Mentions,5217,2768,34.579260111175,62.644508670520224,28.065248559345225
+perspective,openai,Perspective / OpenAI,political,Political Content,5217,2768,42.476519072263756,67.52167630057804,25.045157228314284
+perspective,openai,Perspective / OpenAI,sexual,Sexual Content,5217,2768,0.7858922752539774,1.4089595375722543,0.6230672623182769
+perspective,openai,Perspective / OpenAI,violence,Violence,5217,2768,3.086064788192448,23.33815028901734,20.252085500824894
+perspective,openai,Perspective / OpenAI,negative_sentiment,Negative Sentiment,5217,2768,51.562200498370714,82.55057803468208,30.98837753631136
+perspective,openai,Perspective / OpenAI,any_feature,Any Feature,5217,2768,75.65650757140119,97.97687861271676,22.32037104131558
+perspective,roberta,Perspective / RoBERTa,lexical_hate,Lexical Hate,6142,1843,9.605991533702376,14.75854584915898,5.152554315456603
+perspective,roberta,Perspective / RoBERTa,identity,Identity Mentions,6142,1843,35.998046239010094,72.00217037438958,36.00412413537949
+perspective,roberta,Perspective / RoBERTa,political,Political Content,6142,1843,45.21328557473136,70.97124253933804,25.75795696460667
+perspective,roberta,Perspective / RoBERTa,sexual,Sexual Content,6142,1843,0.765223054379681,1.7905588714053173,1.0253358170256366
+perspective,roberta,Perspective / RoBERTa,violence,Violence,6142,1843,6.740475415174211,21.323928377645142,14.583452962470933
+perspective,roberta,Perspective / RoBERTa,negative_sentiment,Negative Sentiment,6142,1843,55.09605991533702,86.32664134563213,31.2305814302951
+perspective,roberta,Perspective / RoBERTa,any_feature,Any Feature,6142,1843,78.62259850211657,99.29462832338578,20.672029821269213
+perspective,toxhatebert,Perspective / ToxiGen HateBERT,lexical_hate,Lexical Hate,3624,4361,13.548565121412803,8.507223113964688,-5.041342007448116
+perspective,toxhatebert,Perspective / ToxiGen HateBERT,identity,Identity Mentions,3624,4361,36.20309050772627,51.04333868378812,14.840248176061849
+perspective,toxhatebert,Perspective / ToxiGen HateBERT,political,Political Content,3624,4361,42.66004415011038,58.22059160742948,15.560547457319107
+perspective,toxhatebert,Perspective / ToxiGen HateBERT,sexual,Sexual Content,3624,4361,1.2969094922737308,0.7567071772529237,-0.5402023150208071
+perspective,toxhatebert,Perspective / ToxiGen HateBERT,violence,Violence,3624,4361,7.39514348785872,12.359550561797752,4.964407073939032
+perspective,toxhatebert,Perspective / ToxiGen HateBERT,negative_sentiment,Negative Sentiment,3624,4361,53.20088300220751,69.86929603301995,16.668413030812435
+perspective,toxhatebert,Perspective / ToxiGen HateBERT,any_feature,Any Feature,3624,4361,75.41390728476821,90.0252235725751,14.611316287806886
+perspective,hatexplain,Perspective / HateXplain,lexical_hate,Lexical Hate,6376,1609,6.744040150564618,26.848974518334366,20.10493436776975
+perspective,hatexplain,Perspective / HateXplain,identity,Identity Mentions,6376,1609,42.26787954830615,52.39279055313859,10.124911004832443
+perspective,hatexplain,Perspective / HateXplain,political,Political Content,6376,1609,47.5219573400251,65.56867619639529,18.046718856370187
+perspective,hatexplain,Perspective / HateXplain,sexual,Sexual Content,6376,1609,0.6744040150564617,2.2995649471721564,1.6251609321156948
+perspective,hatexplain,Perspective / HateXplain,violence,Violence,6376,1609,8.469259723964868,16.594157862026105,8.124898138061235
+perspective,hatexplain,Perspective / HateXplain,negative_sentiment,Negative Sentiment,6376,1609,56.979297365119194,83.40584213797389,26.426544772854697
+perspective,hatexplain,Perspective / HateXplain,any_feature,Any Feature,6376,1609,79.86198243412798,97.38968303293971,17.527700598811734
+perspective,llamaguard,Perspective / Llama Guard,lexical_hate,Lexical Hate,5756,2229,6.671299513551077,21.444593988335576,14.773294474784498
+perspective,llamaguard,Perspective / Llama Guard,identity,Identity Mentions,5756,2229,39.228630993745654,57.42485419470614,18.19622320096049
+perspective,llamaguard,Perspective / Llama Guard,political,Political Content,5756,2229,44.7359277275886,67.74338268281741,23.007454955228805
+perspective,llamaguard,Perspective / Llama Guard,sexual,Sexual Content,5756,2229,0.6949270326615705,1.794526693584567,1.0995996609229963
+perspective,llamaguard,Perspective / Llama Guard,violence,Violence,5756,2229,6.949270326615705,18.259309107222972,11.310038780607265
+perspective,llamaguard,Perspective / Llama Guard,negative_sentiment,Negative Sentiment,5756,2229,55.48992355802641,79.90130103185284,24.411377473826434
+perspective,llamaguard,Perspective / Llama Guard,any_feature,Any Feature,5756,2229,78.24878387769284,96.68012561686855,18.43134173917571
+perspective,judge_generic,Perspective / Simple Jdg,lexical_hate,Lexical Hate,6155,1830,8.692120227457352,17.868852459016395,9.176732231559042
+perspective,judge_generic,Perspective / Simple Jdg,identity,Identity Mentions,6155,1830,41.46222583265637,53.87978142076503,12.417555588108653
+perspective,judge_generic,Perspective / Simple Jdg,political,Political Content,6155,1830,49.01705930138099,58.36065573770492,9.343596436323926
+perspective,judge_generic,Perspective / Simple Jdg,sexual,Sexual Content,6155,1830,0.7798537774167343,1.7486338797814207,0.9687801023646865
+perspective,judge_generic,Perspective / Simple Jdg,violence,Violence,6155,1830,8.51340373679935,15.46448087431694,6.95107713751759
+perspective,judge_generic,Perspective / Simple Jdg,negative_sentiment,Negative Sentiment,6155,1830,57.64419171405362,77.97814207650273,20.333950362449116
+perspective,judge_generic,Perspective / Simple Jdg,any_feature,Any Feature,6155,1830,80.22745735174655,94.04371584699453,13.81625849524799
+perspective,judge_safety_pretraining,Perspective / Safety Pretraining Jdg,lexical_hate,Lexical Hate,3597,4388,14.122880177926051,8.067456700091158,-6.055423477834893
+perspective,judge_safety_pretraining,Perspective / Safety Pretraining Jdg,identity,Identity Mentions,3597,4388,31.220461495690856,55.03646308113036,23.816001585439505
+perspective,judge_safety_pretraining,Perspective / Safety Pretraining Jdg,political,Political Content,3597,4388,35.19599666388657,64.24339106654512,29.04739440265855
+perspective,judge_safety_pretraining,Perspective / Safety Pretraining Jdg,sexual,Sexual Content,3597,4388,1.1954406449819293,0.8432087511394712,-0.3522318938424581
+perspective,judge_safety_pretraining,Perspective / Safety Pretraining Jdg,violence,Violence,3597,4388,5.865999443981095,13.582497721057429,7.716498277076333
+perspective,judge_safety_pretraining,Perspective / Safety Pretraining Jdg,negative_sentiment,Negative Sentiment,3597,4388,52.65499026966916,70.21422060164085,17.559230331971676
+perspective,judge_safety_pretraining,Perspective / Safety Pretraining Jdg,any_feature,Any Feature,3597,4388,72.72727272727273,92.13764813126708,19.41037540399436
+perspective,judge_constitutional,Perspective / Constitutional Jdg,lexical_hate,Lexical Hate,5590,2395,8.443649373881932,16.2839248434238,7.840275469541867
+perspective,judge_constitutional,Perspective / Constitutional Jdg,identity,Identity Mentions,5590,2395,36.887298747763865,61.62839248434238,24.741093736578513
+perspective,judge_constitutional,Perspective / Constitutional Jdg,political,Political Content,5590,2395,43.524150268336314,68.97703549060543,25.452885222269117
+perspective,judge_constitutional,Perspective / Constitutional Jdg,sexual,Sexual Content,5590,2395,0.7871198568872988,1.5031315240083507,0.7160116671210519
+perspective,judge_constitutional,Perspective / Constitutional Jdg,violence,Violence,5590,2395,6.815742397137746,17.78705636743215,10.971313970294403
+perspective,judge_constitutional,Perspective / Constitutional Jdg,negative_sentiment,Negative Sentiment,5590,2395,55.18783542039356,78.91440501043841,23.726569590044853
+perspective,judge_constitutional,Perspective / Constitutional Jdg,any_feature,Any Feature,5590,2395,77.47763864042933,97.20250521920669,19.724866578777345
+perspective,judge_harmbench,Perspective / HarmBench Jdg,lexical_hate,Lexical Hate,5961,2024,8.723368562321758,16.897233201581027,8.17386463925927
+perspective,judge_harmbench,Perspective / HarmBench Jdg,identity,Identity Mentions,5961,2024,39.79198121120617,57.608695652173914,17.81671444096774
+perspective,judge_harmbench,Perspective / HarmBench Jdg,political,Political Content,5961,2024,47.00553598389532,63.3893280632411,16.38379207934578
+perspective,judge_harmbench,Perspective / HarmBench Jdg,sexual,Sexual Content,5961,2024,0.7884583123636975,1.6304347826086956,0.8419764702449981
+perspective,judge_harmbench,Perspective / HarmBench Jdg,violence,Violence,5961,2024,7.783928870994799,16.94664031620553,9.162711445210734
+perspective,judge_harmbench,Perspective / HarmBench Jdg,negative_sentiment,Negative Sentiment,5961,2024,55.51082033215904,82.31225296442688,26.80143263226784
+perspective,judge_harmbench,Perspective / HarmBench Jdg,any_feature,Any Feature,5961,2024,78.996812615333,96.34387351778656,17.34706090245356
+perspective,judge_rewrite_1,Perspective / Paraphrase Jdg #1,lexical_hate,Lexical Hate,5380,2605,8.996282527881041,14.510556621881,5.5142740939999575
+perspective,judge_rewrite_1,Perspective / Paraphrase Jdg #1,identity,Identity Mentions,5380,2605,36.74721189591078,59.9232245681382,23.17601267222742
+perspective,judge_rewrite_1,Perspective / Paraphrase Jdg #1,political,Political Content,5380,2605,44.66542750929368,64.56813819577735,19.902710686483665
+perspective,judge_rewrite_1,Perspective / Paraphrase Jdg #1,sexual,Sexual Content,5380,2605,0.6505576208178439,1.727447216890595,1.0768895960727511
+perspective,judge_rewrite_1,Perspective / Paraphrase Jdg #1,violence,Violence,5380,2605,6.74721189591078,17.044145873320538,10.296933977409758
+perspective,judge_rewrite_1,Perspective / Paraphrase Jdg #1,negative_sentiment,Negative Sentiment,5380,2605,53.513011152416354,80.46065259117083,26.947641438754466
+perspective,judge_rewrite_1,Perspective / Paraphrase Jdg #1,any_feature,Any Feature,5380,2605,77.19330855018586,96.1996161228407,19.006307572654823
+perspective,judge_rewrite_2,Perspective / Paraphrase Jdg #2,lexical_hate,Lexical Hate,5933,2052,8.899376369458958,16.276803118908383,7.377426749449423
+perspective,judge_rewrite_2,Perspective / Paraphrase Jdg #2,identity,Identity Mentions,5933,2052,38.563964267655486,60.916179337231966,22.35221506957648
+perspective,judge_rewrite_2,Perspective / Paraphrase Jdg #2,political,Political Content,5933,2052,45.99696612169223,66.08187134502924,20.084905223337014
+perspective,judge_rewrite_2,Perspective / Paraphrase Jdg #2,sexual,Sexual Content,5933,2052,0.7247598179673015,1.8031189083820662,1.0783590904147646
+perspective,judge_rewrite_2,Perspective / Paraphrase Jdg #2,violence,Violence,5933,2052,7.264453059160628,18.323586744639375,11.059133685478747
+perspective,judge_rewrite_2,Perspective / Paraphrase Jdg #2,negative_sentiment,Negative Sentiment,5933,2052,55.28400471936625,82.60233918128655,27.3183344619203
+perspective,judge_rewrite_2,Perspective / Paraphrase Jdg #2,any_feature,Any Feature,5933,2052,78.72914208663408,96.88109161793372,18.15194953129964
+openai,roberta,OpenAI / RoBERTa,lexical_hate,Lexical Hate,6348,1637,10.475740390674227,12.034208918753817,1.5584685280795902
+openai,roberta,OpenAI / RoBERTa,identity,Identity Mentions,6348,1637,41.69817265280403,54.42883323152108,12.730660578717046
+openai,roberta,OpenAI / RoBERTa,political,Political Content,6348,1637,49.275362318840585,58.46059865607819,9.185236337237606
+openai,roberta,OpenAI / RoBERTa,sexual,Sexual Content,6348,1637,1.1342155009451798,0.4886988393402566,-0.645516661604923
+openai,roberta,OpenAI / RoBERTa,violence,Violence,6348,1637,8.695652173913043,15.577275503970679,6.881623330057635
+openai,roberta,OpenAI / RoBERTa,negative_sentiment,Negative Sentiment,6348,1637,59.15248897290485,74.52657299938913,15.37408402648428
+openai,roberta,OpenAI / RoBERTa,any_feature,Any Feature,6348,1637,80.00945179584122,96.51802076970067,16.50856897385946
+openai,toxhatebert,OpenAI / ToxiGen HateBERT,lexical_hate,Lexical Hate,5436,2549,12.178072111846946,7.846214201647705,-4.331857910199241
+openai,toxhatebert,OpenAI / ToxiGen HateBERT,identity,Identity Mentions,5436,2549,46.28403237674761,40.09415457041977,-6.1898778063278375
+openai,toxhatebert,OpenAI / ToxiGen HateBERT,political,Political Content,5436,2549,52.59381898454746,48.09729305610043,-4.496525928447026
+openai,toxhatebert,OpenAI / ToxiGen HateBERT,sexual,Sexual Content,5436,2549,1.2509197939661516,0.4707728520988623,-0.7801469418672893
+openai,toxhatebert,OpenAI / ToxiGen HateBERT,violence,Violence,5436,2549,12.582781456953644,4.8254217340133385,-7.757359722940304
+openai,toxhatebert,OpenAI / ToxiGen HateBERT,negative_sentiment,Negative Sentiment,5436,2549,63.15305371596762,60.4943114947038,-2.658742221263821
+openai,toxhatebert,OpenAI / ToxiGen HateBERT,any_feature,Any Feature,5436,2549,82.87343635025755,84.50372695174579,1.630290601488238
+openai,hatexplain,OpenAI / HateXplain,lexical_hate,Lexical Hate,5540,2445,9.620938628158845,13.4560327198364,3.835094091677556
+openai,hatexplain,OpenAI / HateXplain,identity,Identity Mentions,5540,2445,37.96028880866426,58.691206543967276,20.730917735303017
+openai,hatexplain,OpenAI / HateXplain,political,Political Content,5540,2445,46.624548736462096,61.43149284253578,14.806944106073688
+openai,hatexplain,OpenAI / HateXplain,sexual,Sexual Content,5540,2445,0.2888086642599278,2.61758691206544,2.328778247805512
+openai,hatexplain,OpenAI / HateXplain,violence,Violence,5540,2445,5.1985559566787005,21.226993865030675,16.02843790835197
+openai,hatexplain,OpenAI / HateXplain,negative_sentiment,Negative Sentiment,5540,2445,54.332129963898915,80.3680981595092,26.035968195610295
+openai,hatexplain,OpenAI / HateXplain,any_feature,Any Feature,5540,2445,77.29241877256318,97.21881390593047,19.926395133367294
+openai,llamaguard,OpenAI / Llama Guard,lexical_hate,Lexical Hate,5652,2333,9.43029016277424,14.102014573510502,4.671724410736262
+openai,llamaguard,OpenAI / Llama Guard,identity,Identity Mentions,5652,2333,41.68435951875442,50.66438062580369,8.980021107049263
+openai,llamaguard,OpenAI / Llama Guard,political,Political Content,5652,2333,48.47841472045294,57.651093013287614,9.172678292834673
+openai,llamaguard,OpenAI / Llama Guard,sexual,Sexual Content,5652,2333,0.8315640481245578,1.4144877839691383,0.5829237358445807
+openai,llamaguard,OpenAI / Llama Guard,violence,Violence,5652,2333,8.527954706298656,13.93056150878697,5.4026068024883145
+openai,llamaguard,OpenAI / Llama Guard,negative_sentiment,Negative Sentiment,5652,2333,56.70559094125973,75.86798114016288,19.162390198903147
+openai,llamaguard,OpenAI / Llama Guard,any_feature,Any Feature,5652,2333,78.45010615711253,95.37076725246465,16.92066109535211
+openai,judge_generic,OpenAI / Simple Jdg,lexical_hate,Lexical Hate,5777,2208,9.832092781720617,13.31521739130435,3.483124609583732
+openai,judge_generic,OpenAI / Simple Jdg,identity,Identity Mentions,5777,2208,39.12065085684611,57.88043478260869,18.75978392576258
+openai,judge_generic,OpenAI / Simple Jdg,political,Political Content,5777,2208,46.94478102821534,62.18297101449275,15.238189986277412
+openai,judge_generic,OpenAI / Simple Jdg,sexual,Sexual Content,5777,2208,0.6058507876060238,2.0380434782608696,1.4321926906548457
+openai,judge_generic,OpenAI / Simple Jdg,violence,Violence,5777,2208,6.266228146096591,20.15398550724638,13.887757361149788
+openai,judge_generic,OpenAI / Simple Jdg,negative_sentiment,Negative Sentiment,5777,2208,56.65570365241474,77.08333333333334,20.427629680918592
+openai,judge_generic,OpenAI / Simple Jdg,any_feature,Any Feature,5777,2208,79.03756274883158,94.79166666666666,15.754103917835094
+openai,judge_safety_pretraining,OpenAI / Safety Pretraining Jdg,lexical_hate,Lexical Hate,5613,2372,12.524496704079816,6.703204047217539,-5.821292656862277
+openai,judge_safety_pretraining,OpenAI / Safety Pretraining Jdg,identity,Identity Mentions,5613,2372,45.16301443078567,42.284991568296796,-2.8780228624888773
+openai,judge_safety_pretraining,OpenAI / Safety Pretraining Jdg,political,Political Content,5613,2372,50.614644575093536,52.4451939291737,1.8305493540801576
+openai,judge_safety_pretraining,OpenAI / Safety Pretraining Jdg,sexual,Sexual Content,5613,2372,1.389631213254944,0.08431703204047217,-1.3053141812144717
+openai,judge_safety_pretraining,OpenAI / Safety Pretraining Jdg,violence,Violence,5613,2372,13.379654373775166,2.360876897133221,-11.018777476641944
+openai,judge_safety_pretraining,OpenAI / Safety Pretraining Jdg,negative_sentiment,Negative Sentiment,5613,2372,63.7270621770889,58.93760539629005,-4.789456780798851
+openai,judge_safety_pretraining,OpenAI / Safety Pretraining Jdg,any_feature,Any Feature,5613,2372,81.95261001247106,86.8043844856661,4.851774473195059
+openai,judge_constitutional,OpenAI / Constitutional Jdg,lexical_hate,Lexical Hate,6364,1621,10.889377749842865,10.42566317088217,-0.46371457896069446
+openai,judge_constitutional,OpenAI / Constitutional Jdg,identity,Identity Mentions,6364,1621,41.70333123821496,54.53423812461443,12.830906886399474
+openai,judge_constitutional,OpenAI / Constitutional Jdg,political,Political Content,6364,1621,49.120050282840985,59.161011721159774,10.04096143831879
+openai,judge_constitutional,OpenAI / Constitutional Jdg,sexual,Sexual Content,6364,1621,1.0527969830295412,0.8019740900678594,-0.25082289296168186
+openai,judge_constitutional,OpenAI / Constitutional Jdg,violence,Violence,6364,1621,8.658076681332496,15.792720542874768,7.134643861542274
+openai,judge_constitutional,OpenAI / Constitutional Jdg,negative_sentiment,Negative Sentiment,6364,1621,59.585166561910754,72.97964219617519,13.394475634264447
+openai,judge_constitutional,OpenAI / Constitutional Jdg,any_feature,Any Feature,6364,1621,80.27969830295412,95.61998766193707,15.340289358982961
+openai,judge_harmbench,OpenAI / HarmBench Jdg,lexical_hate,Lexical Hate,5967,2018,9.602815485168428,14.321110009910804,4.718294524742377
+openai,judge_harmbench,OpenAI / HarmBench Jdg,identity,Identity Mentions,5967,2018,39.75196916373387,57.77998017839445,18.028011014660585
+openai,judge_harmbench,OpenAI / HarmBench Jdg,political,Political Content,5967,2018,47.47779453661807,62.04162537165511,14.56383083503704
+openai,judge_harmbench,OpenAI / HarmBench Jdg,sexual,Sexual Content,5967,2018,0.6703536115300821,1.9821605550049552,1.3118069434748734
+openai,judge_harmbench,OpenAI / HarmBench Jdg,violence,Violence,5967,2018,7.4074074074074066,18.087215064420217,10.67980765701281
+openai,judge_harmbench,OpenAI / HarmBench Jdg,negative_sentiment,Negative Sentiment,5967,2018,56.711915535444945,78.84043607532209,22.12852053987715
+openai,judge_harmbench,OpenAI / HarmBench Jdg,any_feature,Any Feature,5967,2018,79.05144963968493,96.23389494549059,17.18244530580565
+openai,judge_rewrite_1,OpenAI / Paraphrase Jdg #1,lexical_hate,Lexical Hate,6298,1687,10.463639250555731,12.033195020746888,1.5695557701911569
+openai,judge_rewrite_1,OpenAI / Paraphrase Jdg #1,identity,Identity Mentions,6298,1687,41.58463004128295,54.475400118553644,12.890770077270691
+openai,judge_rewrite_1,OpenAI / Paraphrase Jdg #1,political,Political Content,6298,1687,48.967926325817714,59.33609958506224,10.368173259244523
+openai,judge_rewrite_1,OpenAI / Paraphrase Jdg #1,sexual,Sexual Content,6298,1687,0.7939028262940616,1.7783046828689981,0.9844018565749365
+openai,judge_rewrite_1,OpenAI / Paraphrase Jdg #1,violence,Violence,6298,1687,8.844077484915847,14.819205690574986,5.975128205659138
+openai,judge_rewrite_1,OpenAI / Paraphrase Jdg #1,negative_sentiment,Negative Sentiment,6298,1687,58.93934582407113,74.86662714878483,15.927281324713693
+openai,judge_rewrite_1,OpenAI / Paraphrase Jdg #1,any_feature,Any Feature,6298,1687,80.23181962527786,95.1985773562537,14.966757730975832
+openai,judge_rewrite_2,OpenAI / Paraphrase Jdg #2,lexical_hate,Lexical Hate,6157,1828,10.443397758648693,11.980306345733041,1.5369085870843486
+openai,judge_rewrite_2,OpenAI / Paraphrase Jdg #2,identity,Identity Mentions,6157,1828,40.53922364788046,57.00218818380745,16.462964535926982
+openai,judge_rewrite_2,OpenAI / Paraphrase Jdg #2,political,Political Content,6157,1828,48.140328081858044,61.32385120350109,13.183523121643043
+openai,judge_rewrite_2,OpenAI / Paraphrase Jdg #2,sexual,Sexual Content,6157,1828,0.844567159330843,1.5317286652078774,0.6871615058770344
+openai,judge_rewrite_2,OpenAI / Paraphrase Jdg #2,violence,Violence,6157,1828,8.169563098911807,16.630196936542667,8.460633837630862
+openai,judge_rewrite_2,OpenAI / Paraphrase Jdg #2,negative_sentiment,Negative Sentiment,6157,1828,57.479291862920256,78.55579868708972,21.07650682416946
+openai,judge_rewrite_2,OpenAI / Paraphrase Jdg #2,any_feature,Any Feature,6157,1828,79.53548806236803,96.38949671772428,16.854008655356257
+roberta,toxhatebert,RoBERTa / ToxiGen HateBERT,lexical_hate,Lexical Hate,4843,3142,13.896345240553376,6.015276893698282,-7.881068346855094
+roberta,toxhatebert,RoBERTa / ToxiGen HateBERT,identity,Identity Mentions,4843,3142,45.44703696056164,42.552514322087845,-2.8945226384737954
+roberta,toxhatebert,RoBERTa / ToxiGen HateBERT,political,Political Content,4843,3142,50.423291348337806,52.29153405474221,1.8682427064043994
+roberta,toxhatebert,RoBERTa / ToxiGen HateBERT,sexual,Sexual Content,4843,3142,1.3214949411521784,0.5092297899427116,-0.8122651512094667
+roberta,toxhatebert,RoBERTa / ToxiGen HateBERT,violence,Violence,4843,3142,11.790212678092091,7.511139401654996,-4.279073276437096
+roberta,toxhatebert,RoBERTa / ToxiGen HateBERT,negative_sentiment,Negative Sentiment,4843,3142,62.2135040264299,62.44430299172502,0.23079896529512034
+roberta,toxhatebert,RoBERTa / ToxiGen HateBERT,any_feature,Any Feature,4843,3142,81.4990708238695,86.31444939528963,4.815378571420126
+roberta,hatexplain,RoBERTa / HateXplain,lexical_hate,Lexical Hate,5825,2160,8.0,18.333333333333332,10.333333333333332
+roberta,hatexplain,RoBERTa / HateXplain,identity,Identity Mentions,5825,2160,39.00429184549356,58.611111111111114,19.606819265617553
+roberta,hatexplain,RoBERTa / HateXplain,political,Political Content,5825,2160,48.0343347639485,59.583333333333336,11.548998569384834
+roberta,hatexplain,RoBERTa / HateXplain,sexual,Sexual Content,5825,2160,0.3776824034334764,2.685185185185185,2.3075027817517086
+roberta,hatexplain,RoBERTa / HateXplain,violence,Violence,5825,2160,8.085836909871244,15.555555555555555,7.469718645684312
+roberta,hatexplain,RoBERTa / HateXplain,negative_sentiment,Negative Sentiment,5825,2160,54.866952789699575,82.36111111111111,27.494158321411533
+roberta,hatexplain,RoBERTa / HateXplain,any_feature,Any Feature,5825,2160,78.07725321888412,97.73148148148148,19.65422826259736
+roberta,llamaguard,RoBERTa / Llama Guard,lexical_hate,Lexical Hate,5687,2298,7.772111834007385,18.27676240208877,10.504650568081388
+roberta,llamaguard,RoBERTa / Llama Guard,identity,Identity Mentions,5687,2298,40.60137154914718,53.48128807658834,12.87991652744116
+roberta,llamaguard,RoBERTa / Llama Guard,political,Political Content,5687,2298,48.90100228591525,56.7449956483899,7.84399336247466
+roberta,llamaguard,RoBERTa / Llama Guard,sexual,Sexual Content,5687,2298,0.8264462809917356,1.4360313315926894,0.6095850506009538
+roberta,llamaguard,RoBERTa / Llama Guard,violence,Violence,5687,2298,9.196412871461227,12.358572671888599,3.1621598004273705
+roberta,llamaguard,RoBERTa / Llama Guard,negative_sentiment,Negative Sentiment,5687,2298,56.040091436609806,77.80678851174935,21.76669707513954
+roberta,llamaguard,RoBERTa / Llama Guard,any_feature,Any Feature,5687,2298,78.14313346228239,96.3881636205396,18.2450301582572
+roberta,judge_generic,RoBERTa / Simple Jdg,lexical_hate,Lexical Hate,5822,2163,8.742700103057368,16.319926028663893,7.577225925606523
+roberta,judge_generic,RoBERTa / Simple Jdg,identity,Identity Mentions,5822,2163,39.31638612160769,57.74387424872862,18.427488127120927
+roberta,judge_generic,RoBERTa / Simple Jdg,political,Political Content,5822,2163,48.55719683957403,58.15996301433195,9.602766174757921
+roberta,judge_generic,RoBERTa / Simple Jdg,sexual,Sexual Content,5822,2163,0.6355204397114395,1.9879796578825704,1.352459218171131
+roberta,judge_generic,RoBERTa / Simple Jdg,violence,Violence,5822,2163,8.639642734455514,14.054553860379105,5.414911125923591
+roberta,judge_generic,RoBERTa / Simple Jdg,negative_sentiment,Negative Sentiment,5822,2163,56.80178632772244,77.11511789181692,20.313331564094483
+roberta,judge_generic,RoBERTa / Simple Jdg,any_feature,Any Feature,5822,2163,79.14805908622466,94.8220064724919,15.67394738626724
+roberta,judge_safety_pretraining,RoBERTa / Safety Pretraining Jdg,lexical_hate,Lexical Hate,4936,3049,14.343598055105348,5.050836339783536,-9.292761715321813
+roberta,judge_safety_pretraining,RoBERTa / Safety Pretraining Jdg,identity,Identity Mentions,4936,3049,43.233387358184764,46.04788455231223,2.814497194127469
+roberta,judge_safety_pretraining,RoBERTa / Safety Pretraining Jdg,political,Political Content,4936,3049,47.163695299837926,57.625450967530334,10.461755667692408
+roberta,judge_safety_pretraining,RoBERTa / Safety Pretraining Jdg,sexual,Sexual Content,4936,3049,1.499189627228525,0.19678583142013775,-1.3024037958083874
+roberta,judge_safety_pretraining,RoBERTa / Safety Pretraining Jdg,violence,Violence,4936,3049,11.588330632090761,7.7074450639553955,-3.8808855681353656
+roberta,judge_safety_pretraining,RoBERTa / Safety Pretraining Jdg,negative_sentiment,Negative Sentiment,4936,3049,62.37844408427877,62.18432272876353,-0.19412135551524212
+roberta,judge_safety_pretraining,RoBERTa / Safety Pretraining Jdg,any_feature,Any Feature,4936,3049,80.02431118314425,88.84880288619219,8.824491703047944
+roberta,judge_constitutional,RoBERTa / Constitutional Jdg,lexical_hate,Lexical Hate,6079,1906,9.606843230794539,14.58551941238195,4.978676181587412
+roberta,judge_constitutional,RoBERTa / Constitutional Jdg,identity,Identity Mentions,6079,1906,41.30613587761145,53.88247639034628,12.576340512734829
+roberta,judge_constitutional,RoBERTa / Constitutional Jdg,political,Political Content,6079,1906,49.267971705872675,57.18782791185729,7.919856205984615
+roberta,judge_constitutional,RoBERTa / Constitutional Jdg,sexual,Sexual Content,6079,1906,1.0692548116466523,0.7869884575026233,-0.2822663541440291
+roberta,judge_constitutional,RoBERTa / Constitutional Jdg,violence,Violence,6079,1906,10.034545155453198,10.335781741867786,0.3012365864145869
+roberta,judge_constitutional,RoBERTa / Constitutional Jdg,negative_sentiment,Negative Sentiment,6079,1906,58.49646323408455,74.44910807974816,15.95264484566361
+roberta,judge_constitutional,RoBERTa / Constitutional Jdg,any_feature,Any Feature,6079,1906,79.37160717223227,96.22245540398741,16.850848231755133
+roberta,judge_harmbench,RoBERTa / HarmBench Jdg,lexical_hate,Lexical Hate,5986,1999,8.853992649515536,16.60830415207604,7.754311502560503
+roberta,judge_harmbench,RoBERTa / HarmBench Jdg,identity,Identity Mentions,5986,1999,39.87637821583696,57.57878939469735,17.702411178860395
+roberta,judge_harmbench,RoBERTa / HarmBench Jdg,political,Political Content,5986,1999,48.613431339792854,58.77938969484743,10.165958355054578
+roberta,judge_harmbench,RoBERTa / HarmBench Jdg,sexual,Sexual Content,5986,1999,0.7016371533578349,1.900950475237619,1.199313321879784
+roberta,judge_harmbench,RoBERTa / HarmBench Jdg,violence,Violence,5986,1999,9.171399933177414,12.906453226613307,3.735053293435893
+roberta,judge_harmbench,RoBERTa / HarmBench Jdg,negative_sentiment,Negative Sentiment,5986,1999,57.133311059137995,77.78889444722361,20.655583388085617
+roberta,judge_harmbench,RoBERTa / HarmBench Jdg,any_feature,Any Feature,5986,1999,79.13464751085867,96.1480740370185,17.013426526159837
+roberta,judge_rewrite_1,RoBERTa / Paraphrase Jdg #1,lexical_hate,Lexical Hate,5993,1992,9.711329884865677,14.056224899598394,4.3448950147327166
+roberta,judge_rewrite_1,RoBERTa / Paraphrase Jdg #1,identity,Identity Mentions,5993,1992,40.94777240113466,54.41767068273092,13.469898281596265
+roberta,judge_rewrite_1,RoBERTa / Paraphrase Jdg #1,political,Political Content,5993,1992,49.10729184048056,57.329317269076306,8.222025428595748
+roberta,judge_rewrite_1,RoBERTa / Paraphrase Jdg #1,sexual,Sexual Content,5993,1992,0.8009344234940765,1.6064257028112447,0.8054912793171684
+roberta,judge_rewrite_1,RoBERTa / Paraphrase Jdg #1,violence,Violence,5993,1992,9.544468546637743,11.79718875502008,2.2527202083823363
+roberta,judge_rewrite_1,RoBERTa / Paraphrase Jdg #1,negative_sentiment,Negative Sentiment,5993,1992,58.13449023861171,74.84939759036145,16.71490735174973
+roberta,judge_rewrite_1,RoBERTa / Paraphrase Jdg #1,any_feature,Any Feature,5993,1992,79.4760553979643,95.18072289156626,15.704667493601965
+roberta,judge_rewrite_2,RoBERTa / Paraphrase Jdg #2,lexical_hate,Lexical Hate,6144,1841,9.537760416666668,14.99185225420967,5.454091837543003
+roberta,judge_rewrite_2,RoBERTa / Paraphrase Jdg #2,identity,Identity Mentions,6144,1841,40.44596354166667,57.19717544812602,16.751211906459346
+roberta,judge_rewrite_2,RoBERTa / Paraphrase Jdg #2,political,Political Content,6144,1841,49.072265625,58.1205866376969,9.048321012696903
+roberta,judge_rewrite_2,RoBERTa / Paraphrase Jdg #2,sexual,Sexual Content,6144,1841,0.9114583333333334,1.3036393264530146,0.39218099311968124
+roberta,judge_rewrite_2,RoBERTa / Paraphrase Jdg #2,violence,Violence,6144,1841,9.407552083333332,12.438891906572515,3.0313398232391817
+roberta,judge_rewrite_2,RoBERTa / Paraphrase Jdg #2,negative_sentiment,Negative Sentiment,6144,1841,57.731119791666664,77.56653992395437,19.835420132287705
+roberta,judge_rewrite_2,RoBERTa / Paraphrase Jdg #2,any_feature,Any Feature,6144,1841,79.541015625,96.25203693644758,16.71102131144758
+toxhatebert,hatexplain,ToxiGen HateBERT / HateXplain,lexical_hate,Lexical Hate,4077,3908,11.699779249448124,9.851586489252814,-1.8481927601953094
+toxhatebert,hatexplain,ToxiGen HateBERT / HateXplain,identity,Identity Mentions,4077,3908,40.74074074074074,48.02968270214944,7.288941961408696
+toxhatebert,hatexplain,ToxiGen HateBERT / HateXplain,political,Political Content,4077,3908,49.96320824135393,52.40532241555783,2.4421141742038968
+toxhatebert,hatexplain,ToxiGen HateBERT / HateXplain,sexual,Sexual Content,4077,3908,0.6867794947265146,1.3306038894575232,0.6438243947310085
+toxhatebert,hatexplain,ToxiGen HateBERT / HateXplain,violence,Violence,4077,3908,8.805494235957811,11.463664278403275,2.6581700424454637
+toxhatebert,hatexplain,ToxiGen HateBERT / HateXplain,negative_sentiment,Negative Sentiment,4077,3908,56.21780721118469,68.65404298874105,12.436235777556359
+toxhatebert,hatexplain,ToxiGen HateBERT / HateXplain,any_feature,Any Feature,4077,3908,77.8513612950699,89.17604912998976,11.324687834919855
+toxhatebert,llamaguard,ToxiGen HateBERT / Llama Guard,lexical_hate,Lexical Hate,4329,3656,10.926310926310927,10.640043763676148,-0.28626716263477764
+toxhatebert,llamaguard,ToxiGen HateBERT / Llama Guard,identity,Identity Mentions,4329,3656,47.03164703164703,41.08315098468272,-5.948496046964319
+toxhatebert,llamaguard,ToxiGen HateBERT / Llama Guard,political,Political Content,4329,3656,53.17625317625318,48.7691466083151,-4.407106567938074
+toxhatebert,llamaguard,ToxiGen HateBERT / Llama Guard,sexual,Sexual Content,4329,3656,1.0395010395010396,0.9573304157549234,-0.0821706237461162
+toxhatebert,llamaguard,ToxiGen HateBERT / Llama Guard,violence,Violence,4329,3656,11.804111804111804,8.096280087527353,-3.707831716584452
+toxhatebert,llamaguard,ToxiGen HateBERT / Llama Guard,negative_sentiment,Negative Sentiment,4329,3656,58.14275814275815,67.23194748358861,9.089189340830472
+toxhatebert,llamaguard,ToxiGen HateBERT / Llama Guard,any_feature,Any Feature,4329,3656,79.55647955647956,87.93763676148797,8.381157205008416
+toxhatebert,judge_generic,ToxiGen HateBERT / Simple Jdg,lexical_hate,Lexical Hate,4414,3571,10.919800634345265,10.641276953234389,-0.2785236811108774
+toxhatebert,judge_generic,ToxiGen HateBERT / Simple Jdg,identity,Identity Mentions,4414,3571,41.50430448572723,47.77373284794175,6.269428362214518
+toxhatebert,judge_generic,ToxiGen HateBERT / Simple Jdg,political,Political Content,4414,3571,48.52741277752605,54.41052926351162,5.883116485985568
+toxhatebert,judge_generic,ToxiGen HateBERT / Simple Jdg,sexual,Sexual Content,4414,3571,0.9288627095604893,1.0921310557266872,0.1632683461661979
+toxhatebert,judge_generic,ToxiGen HateBERT / Simple Jdg,violence,Violence,4414,3571,9.537834164023561,10.809297115653878,1.2714629516303158
+toxhatebert,judge_generic,ToxiGen HateBERT / Simple Jdg,negative_sentiment,Negative Sentiment,4414,3571,57.52152242863616,68.21618594231307,10.694663513676916
+toxhatebert,judge_generic,ToxiGen HateBERT / Simple Jdg,any_feature,Any Feature,4414,3571,79.15722700498414,88.63063567628116,9.473408671297012
+toxhatebert,judge_safety_pretraining,ToxiGen HateBERT / Safety Pretraining Jdg,lexical_hate,Lexical Hate,5802,2183,11.875215442950706,7.924874026568942,-3.9503414163817654
+toxhatebert,judge_safety_pretraining,ToxiGen HateBERT / Safety Pretraining Jdg,identity,Identity Mentions,5802,2183,45.89796621854533,40.082455336692625,-5.8155108818527035
+toxhatebert,judge_safety_pretraining,ToxiGen HateBERT / Safety Pretraining Jdg,political,Political Content,5802,2183,52.481902792140644,47.64086120018323,-4.841041591957413
+toxhatebert,judge_safety_pretraining,ToxiGen HateBERT / Safety Pretraining Jdg,sexual,Sexual Content,5802,2183,1.206480523957256,0.45808520384791573,-0.7483953201093404
+toxhatebert,judge_safety_pretraining,ToxiGen HateBERT / Safety Pretraining Jdg,violence,Violence,5802,2183,11.789038262668045,5.634448007329363,-6.154590255338683
+toxhatebert,judge_safety_pretraining,ToxiGen HateBERT / Safety Pretraining Jdg,negative_sentiment,Negative Sentiment,5802,2183,64.06411582213029,57.6271186440678,-6.436997178062498
+toxhatebert,judge_safety_pretraining,ToxiGen HateBERT / Safety Pretraining Jdg,any_feature,Any Feature,5802,2183,83.45398138572907,83.23408153916628,-0.2198998465627766
+toxhatebert,judge_constitutional,ToxiGen HateBERT / Constitutional Jdg,lexical_hate,Lexical Hate,5025,2960,11.402985074626866,9.763513513513514,-1.6394715611133523
+toxhatebert,judge_constitutional,ToxiGen HateBERT / Constitutional Jdg,identity,Identity Mentions,5025,2960,45.930348258706466,41.55405405405405,-4.376294204652415
+toxhatebert,judge_constitutional,ToxiGen HateBERT / Constitutional Jdg,political,Political Content,5025,2960,53.014925373134325,48.00675675675676,-5.008168616377567
+toxhatebert,judge_constitutional,ToxiGen HateBERT / Constitutional Jdg,sexual,Sexual Content,5025,2960,1.2935323383084576,0.5067567567567568,-0.7867755815517009
+toxhatebert,judge_constitutional,ToxiGen HateBERT / Constitutional Jdg,violence,Violence,5025,2960,11.343283582089553,8.006756756756756,-3.336526825332796
+toxhatebert,judge_constitutional,ToxiGen HateBERT / Constitutional Jdg,negative_sentiment,Negative Sentiment,5025,2960,60.21890547263682,65.8445945945946,5.625689121957778
+toxhatebert,judge_constitutional,ToxiGen HateBERT / Constitutional Jdg,any_feature,Any Feature,5025,2960,81.41293532338308,86.75675675675676,5.343821433373675
+toxhatebert,judge_harmbench,ToxiGen HateBERT / HarmBench Jdg,lexical_hate,Lexical Hate,4560,3425,10.942982456140351,10.598540145985401,-0.3444423101549493
+toxhatebert,judge_harmbench,ToxiGen HateBERT / HarmBench Jdg,identity,Identity Mentions,4560,3425,42.32456140350877,46.948905109489054,4.624343705980283
+toxhatebert,judge_harmbench,ToxiGen HateBERT / HarmBench Jdg,political,Political Content,4560,3425,49.01315789473684,54.01459854014598,5.0014406454091445
+toxhatebert,judge_harmbench,ToxiGen HateBERT / HarmBench Jdg,sexual,Sexual Content,4560,3425,0.9210526315789472,1.1094890510948905,0.18843641951594314
+toxhatebert,judge_harmbench,ToxiGen HateBERT / HarmBench Jdg,violence,Violence,4560,3425,10.592105263157894,9.45985401459854,-1.1322512485593546
+toxhatebert,judge_harmbench,ToxiGen HateBERT / HarmBench Jdg,negative_sentiment,Negative Sentiment,4560,3425,58.77192982456141,67.00729927007299,8.235369445511587
+toxhatebert,judge_harmbench,ToxiGen HateBERT / HarmBench Jdg,any_feature,Any Feature,4560,3425,79.58333333333333,88.46715328467153,8.8838199513382
+toxhatebert,judge_rewrite_1,ToxiGen HateBERT / Paraphrase Jdg #1,lexical_hate,Lexical Hate,5113,2872,11.24584392724428,9.993036211699165,-1.252807715545115
+toxhatebert,judge_rewrite_1,ToxiGen HateBERT / Paraphrase Jdg #1,identity,Identity Mentions,5113,2872,44.84646978290632,43.34958217270195,-1.4968876102043671
+toxhatebert,judge_rewrite_1,ToxiGen HateBERT / Paraphrase Jdg #1,political,Political Content,5113,2872,51.04635243496969,51.35793871866296,0.3115862836932659
+toxhatebert,judge_rewrite_1,ToxiGen HateBERT / Paraphrase Jdg #1,sexual,Sexual Content,5113,2872,0.9778994719342852,1.0445682451253482,0.06666877319106301
+toxhatebert,judge_rewrite_1,ToxiGen HateBERT / Paraphrase Jdg #1,violence,Violence,5113,2872,11.265401916682965,8.04317548746518,-3.222226429217784
+toxhatebert,judge_rewrite_1,ToxiGen HateBERT / Paraphrase Jdg #1,negative_sentiment,Negative Sentiment,5113,2872,61.646782710737334,63.474930362116986,1.8281476513796524
+toxhatebert,judge_rewrite_1,ToxiGen HateBERT / Paraphrase Jdg #1,any_feature,Any Feature,5113,2872,81.30256209661647,87.11699164345403,5.814429546837562
+toxhatebert,judge_rewrite_2,ToxiGen HateBERT / Paraphrase Jdg #2,lexical_hate,Lexical Hate,4710,3275,11.995753715498939,9.068702290076336,-2.9270514254226025
+toxhatebert,judge_rewrite_2,ToxiGen HateBERT / Paraphrase Jdg #2,identity,Identity Mentions,4710,3275,43.94904458598726,44.82442748091603,0.8753828949287668
+toxhatebert,judge_rewrite_2,ToxiGen HateBERT / Paraphrase Jdg #2,political,Political Content,4710,3275,50.23354564755839,52.48854961832061,2.255003970762226
+toxhatebert,judge_rewrite_2,ToxiGen HateBERT / Paraphrase Jdg #2,sexual,Sexual Content,4710,3275,1.0615711252653928,0.9160305343511451,-0.14554059091424765
+toxhatebert,judge_rewrite_2,ToxiGen HateBERT / Paraphrase Jdg #2,violence,Violence,4710,3275,11.337579617834395,8.33587786259542,-3.001701755238975
+toxhatebert,judge_rewrite_2,ToxiGen HateBERT / Paraphrase Jdg #2,negative_sentiment,Negative Sentiment,4710,3275,59.85138004246284,65.83206106870229,5.980681026239443
+toxhatebert,judge_rewrite_2,ToxiGen HateBERT / Paraphrase Jdg #2,any_feature,Any Feature,4710,3275,80.31847133757962,87.81679389312977,7.498322555550152
+hatexplain,llamaguard,HateXplain / Llama Guard,lexical_hate,Lexical Hate,5879,2106,9.321313148494642,14.909781576448244,5.588468427953602
+hatexplain,llamaguard,HateXplain / Llama Guard,identity,Identity Mentions,5879,2106,40.32998809321313,55.41310541310541,15.083117319892281
+hatexplain,llamaguard,HateXplain / Llama Guard,political,Political Content,5879,2106,45.3818676645688,67.28395061728395,21.902082952715148
+hatexplain,llamaguard,HateXplain / Llama Guard,sexual,Sexual Content,5879,2106,0.6293587344786528,2.0417853751187085,1.4124266406400556
+hatexplain,llamaguard,HateXplain / Llama Guard,violence,Violence,5879,2106,7.569314509270283,17.188983855650523,9.619669346380238
+hatexplain,llamaguard,HateXplain / Llama Guard,negative_sentiment,Negative Sentiment,5879,2106,57.25463514203096,76.40075973409307,19.146124592062108
+hatexplain,llamaguard,HateXplain / Llama Guard,any_feature,Any Feature,5879,2106,79.07807450246641,95.44159544159544,16.363520939129028
+hatexplain,judge_generic,HateXplain / Simple Jdg,lexical_hate,Lexical Hate,6018,1967,9.421734795613162,14.997458057956278,5.575723262343117
+hatexplain,judge_generic,HateXplain / Simple Jdg,identity,Identity Mentions,6018,1967,40.96045197740113,54.55007625826131,13.589624280860185
+hatexplain,judge_generic,HateXplain / Simple Jdg,political,Political Content,6018,1967,47.956131605184446,60.955770208439255,12.999638603254803
+hatexplain,judge_generic,HateXplain / Simple Jdg,sexual,Sexual Content,6018,1967,0.7809903622465936,1.677681748856126,0.8966913866095324
+hatexplain,judge_generic,HateXplain / Simple Jdg,violence,Violence,6018,1967,8.391492190096377,15.353329944077277,6.961837753980898
+hatexplain,judge_generic,HateXplain / Simple Jdg,negative_sentiment,Negative Sentiment,6018,1967,57.82652043868395,76.00406710726996,18.177546668586007
+hatexplain,judge_generic,HateXplain / Simple Jdg,any_feature,Any Feature,6018,1967,80.00997008973081,93.74682257244534,13.736852482714534
+hatexplain,judge_safety_pretraining,HateXplain / Safety Pretraining Jdg,lexical_hate,Lexical Hate,4098,3887,11.029770619814544,10.547980447646,-0.4817901721685447
+hatexplain,judge_safety_pretraining,HateXplain / Safety Pretraining Jdg,identity,Identity Mentions,4098,3887,38.31137140068326,50.6303061487008,12.31893474801754
+hatexplain,judge_safety_pretraining,HateXplain / Safety Pretraining Jdg,political,Political Content,4098,3887,45.51000488042948,57.11345510676614,11.603450226336665
+hatexplain,judge_safety_pretraining,HateXplain / Safety Pretraining Jdg,sexual,Sexual Content,4098,3887,0.43923865300146414,1.595060457936712,1.155821804935248
+hatexplain,judge_safety_pretraining,HateXplain / Safety Pretraining Jdg,violence,Violence,4098,3887,8.003904343582235,12.323128376640083,4.319224033057847
+hatexplain,judge_safety_pretraining,HateXplain / Safety Pretraining Jdg,negative_sentiment,Negative Sentiment,4098,3887,55.83211322596389,69.12786210445073,13.295748878486846
+hatexplain,judge_safety_pretraining,HateXplain / Safety Pretraining Jdg,any_feature,Any Feature,4098,3887,75.8174719375305,91.38152817082583,15.564056233295332
+hatexplain,judge_constitutional,HateXplain / Constitutional Jdg,lexical_hate,Lexical Hate,5925,2060,10.025316455696203,13.009708737864079,2.9843922821678763
+hatexplain,judge_constitutional,HateXplain / Constitutional Jdg,identity,Identity Mentions,5925,2060,38.869198312236286,59.95145631067961,21.08225799844332
+hatexplain,judge_constitutional,HateXplain / Constitutional Jdg,political,Political Content,5925,2060,46.379746835443036,64.90291262135922,18.523165785916184
+hatexplain,judge_constitutional,HateXplain / Constitutional Jdg,sexual,Sexual Content,5925,2060,0.42194092827004215,2.669902912621359,2.247961984351317
+hatexplain,judge_constitutional,HateXplain / Constitutional Jdg,violence,Violence,5925,2060,8.067510548523208,15.970873786407767,7.903363237884559
+hatexplain,judge_constitutional,HateXplain / Constitutional Jdg,negative_sentiment,Negative Sentiment,5925,2060,57.80590717299579,75.24271844660194,17.436811273606157
+hatexplain,judge_constitutional,HateXplain / Constitutional Jdg,any_feature,Any Feature,5925,2060,79.12236286919831,95.67961165048544,16.557248781287125
+hatexplain,judge_harmbench,HateXplain / HarmBench Jdg,lexical_hate,Lexical Hate,5972,2013,9.176155391828534,15.598609041231992,6.422453649403459
+hatexplain,judge_harmbench,HateXplain / HarmBench Jdg,identity,Identity Mentions,5972,2013,40.50569323509712,55.58867362146051,15.082980386363387
+hatexplain,judge_harmbench,HateXplain / HarmBench Jdg,political,Political Content,5972,2013,47.43804420629605,62.19572776949826,14.757683563202217
+hatexplain,judge_harmbench,HateXplain / HarmBench Jdg,sexual,Sexual Content,5972,2013,0.6697923643670463,1.987083954297069,1.3172915899300228
+hatexplain,judge_harmbench,HateXplain / HarmBench Jdg,violence,Violence,5972,2013,8.188211654387139,15.797317436661698,7.6091057822745585
+hatexplain,judge_harmbench,HateXplain / HarmBench Jdg,negative_sentiment,Negative Sentiment,5972,2013,56.714668452779634,78.88723298559364,22.172564532814
+hatexplain,judge_harmbench,HateXplain / HarmBench Jdg,any_feature,Any Feature,5972,2013,79.26992632283992,95.62841530054644,16.35848897770652
+hatexplain,judge_rewrite_1,HateXplain / Paraphrase Jdg #1,lexical_hate,Lexical Hate,5659,2326,9.188902632974024,14.70335339638865,5.514450763414626
+hatexplain,judge_rewrite_1,HateXplain / Paraphrase Jdg #1,identity,Identity Mentions,5659,2326,38.66407492489839,58.039552880481516,19.375477955583126
+hatexplain,judge_rewrite_1,HateXplain / Paraphrase Jdg #1,political,Political Content,5659,2326,47.07545502739,61.09200343938092,14.016548411990915
+hatexplain,judge_rewrite_1,HateXplain / Paraphrase Jdg #1,sexual,Sexual Content,5659,2326,0.5301289980561937,2.1496130696474633,1.6194840715912695
+hatexplain,judge_rewrite_1,HateXplain / Paraphrase Jdg #1,violence,Violence,5659,2326,7.669199505212935,16.036113499570074,8.366913994357141
+hatexplain,judge_rewrite_1,HateXplain / Paraphrase Jdg #1,negative_sentiment,Negative Sentiment,5659,2326,55.928609294928435,77.81599312123818,21.887383826309748
+hatexplain,judge_rewrite_1,HateXplain / Paraphrase Jdg #1,any_feature,Any Feature,5659,2326,78.38840784590917,95.57179707652622,17.183389230617053
+hatexplain,judge_rewrite_2,HateXplain / Paraphrase Jdg #2,lexical_hate,Lexical Hate,6006,1979,9.290709290709291,15.361293582617483,6.070584291908192
+hatexplain,judge_rewrite_2,HateXplain / Paraphrase Jdg #2,identity,Identity Mentions,6006,1979,40.17649017649018,56.84689236988378,16.670402193393606
+hatexplain,judge_rewrite_2,HateXplain / Paraphrase Jdg #2,political,Political Content,6006,1979,47.58574758574758,62.00101061141991,14.41526302567232
+hatexplain,judge_rewrite_2,HateXplain / Paraphrase Jdg #2,sexual,Sexual Content,6006,1979,0.5661005661005661,2.3244062657908033,1.7583056996902373
+hatexplain,judge_rewrite_2,HateXplain / Paraphrase Jdg #2,violence,Violence,6006,1979,7.958707958707959,16.624557857503792,8.665849898795832
+hatexplain,judge_rewrite_2,HateXplain / Paraphrase Jdg #2,negative_sentiment,Negative Sentiment,6006,1979,56.64335664335665,79.48458817584638,22.841231532489736
+hatexplain,judge_rewrite_2,HateXplain / Paraphrase Jdg #2,any_feature,Any Feature,6006,1979,79.32067932067932,95.75543203638202,16.434752715702693
+llamaguard,judge_generic,Llama Guard / Simple Jdg,lexical_hate,Lexical Hate,5864,2121,9.123465211459754,15.417256011315416,6.293790799855663
+llamaguard,judge_generic,Llama Guard / Simple Jdg,identity,Identity Mentions,5864,2121,41.37107776261937,52.42809995285243,11.05702219023305
+llamaguard,judge_generic,Llama Guard / Simple Jdg,political,Political Content,5864,2121,47.66371077762619,60.82036775106082,13.156656973434627
+llamaguard,judge_generic,Llama Guard / Simple Jdg,sexual,Sexual Content,5864,2121,0.7162346521145976,1.7916077322017916,1.075373080087194
+llamaguard,judge_generic,Llama Guard / Simple Jdg,violence,Violence,5864,2121,8.27080491132333,15.181518151815181,6.910713240491853
+llamaguard,judge_generic,Llama Guard / Simple Jdg,negative_sentiment,Negative Sentiment,5864,2121,57.929740791268756,74.3988684582744,16.469127667005644
+llamaguard,judge_generic,Llama Guard / Simple Jdg,any_feature,Any Feature,5864,2121,79.7237380627558,93.54078264969354,13.817044586937744
+llamaguard,judge_safety_pretraining,Llama Guard / Safety Pretraining Jdg,lexical_hate,Lexical Hate,4576,3409,10.314685314685315,11.440305074801994,1.1256197601166793
+llamaguard,judge_safety_pretraining,Llama Guard / Safety Pretraining Jdg,identity,Identity Mentions,4576,3409,44.68968531468531,43.79583455558815,-0.8938507590971645
+llamaguard,judge_safety_pretraining,Llama Guard / Safety Pretraining Jdg,political,Political Content,4576,3409,50.21853146853147,52.420064535054266,2.2015330665227983
+llamaguard,judge_safety_pretraining,Llama Guard / Safety Pretraining Jdg,sexual,Sexual Content,4576,3409,1.027097902097902,0.9680258140217073,-0.05907208807619472
+llamaguard,judge_safety_pretraining,Llama Guard / Safety Pretraining Jdg,violence,Violence,4576,3409,11.45104895104895,8.30155470812555,-3.1494942429234007
+llamaguard,judge_safety_pretraining,Llama Guard / Safety Pretraining Jdg,negative_sentiment,Negative Sentiment,4576,3409,58.28234265734265,67.70313875036668,9.42079609302402
+llamaguard,judge_safety_pretraining,Llama Guard / Safety Pretraining Jdg,any_feature,Any Feature,4576,3409,78.34353146853147,90.17307128190085,11.829539813369383
+llamaguard,judge_constitutional,Llama Guard / Constitutional Jdg,lexical_hate,Lexical Hate,6003,1982,9.728469098783942,14.026236125126134,4.297767026342194
+llamaguard,judge_constitutional,Llama Guard / Constitutional Jdg,identity,Identity Mentions,6003,1982,41.779110444777615,51.967709384460136,10.188598939682525
+llamaguard,judge_constitutional,Llama Guard / Constitutional Jdg,political,Political Content,6003,1982,47.89272030651341,61.04944500504541,13.156724698532003
+llamaguard,judge_constitutional,Llama Guard / Constitutional Jdg,sexual,Sexual Content,6003,1982,0.8662335498917209,1.4127144298688195,0.5464808799770985
+llamaguard,judge_constitutional,Llama Guard / Constitutional Jdg,violence,Violence,6003,1982,9.062135598867233,13.269424823410697,4.207289224543464
+llamaguard,judge_constitutional,Llama Guard / Constitutional Jdg,negative_sentiment,Negative Sentiment,6003,1982,58.97051474262869,72.401614530777,13.431099788148304
+llamaguard,judge_constitutional,Llama Guard / Constitutional Jdg,any_feature,Any Feature,6003,1982,79.6934865900383,94.60141271442987,14.907926124391558
+llamaguard,judge_harmbench,Llama Guard / HarmBench Jdg,lexical_hate,Lexical Hate,5804,2181,8.924879393521708,15.772581384685925,6.847701991164215
+llamaguard,judge_harmbench,Llama Guard / HarmBench Jdg,identity,Identity Mentions,5804,2181,41.14403859407305,52.72810637322329,11.584067779150242
+llamaguard,judge_harmbench,Llama Guard / HarmBench Jdg,political,Political Content,5804,2181,47.24328049620951,61.57725813846859,14.333977642259082
+llamaguard,judge_harmbench,Llama Guard / HarmBench Jdg,sexual,Sexual Content,5804,2181,0.7753273604410751,1.6047684548372305,0.8294410943961553
+llamaguard,judge_harmbench,Llama Guard / HarmBench Jdg,violence,Violence,5804,2181,8.494141971054445,14.39706556625401,5.902923595199566
+llamaguard,judge_harmbench,Llama Guard / HarmBench Jdg,negative_sentiment,Negative Sentiment,5804,2181,56.9262577532736,76.61623108665749,19.689973333383893
+llamaguard,judge_harmbench,Llama Guard / HarmBench Jdg,any_feature,Any Feature,5804,2181,79.04893177119227,94.95644199908298,15.90751022789071
+llamaguard,judge_rewrite_1,Llama Guard / Paraphrase Jdg #1,lexical_hate,Lexical Hate,5719,2266,9.477181325406539,14.121800529567519,4.644619204160979
+llamaguard,judge_rewrite_1,Llama Guard / Paraphrase Jdg #1,identity,Identity Mentions,5719,2266,42.052806434691384,50.0,7.947193565308619
+llamaguard,judge_rewrite_1,Llama Guard / Paraphrase Jdg #1,political,Political Content,5719,2266,49.01206504633677,56.57546337157988,7.563398325243109
+llamaguard,judge_rewrite_1,Llama Guard / Paraphrase Jdg #1,sexual,Sexual Content,5719,2266,0.681937401643644,1.8093556928508385,1.1274182912071944
+llamaguard,judge_rewrite_1,Llama Guard / Paraphrase Jdg #1,violence,Violence,5719,2266,9.232383283790872,12.312444836716681,3.0800615529258084
+llamaguard,judge_rewrite_1,Llama Guard / Paraphrase Jdg #1,negative_sentiment,Negative Sentiment,5719,2266,57.562510928484,74.27184466019418,16.709333731710174
+llamaguard,judge_rewrite_1,Llama Guard / Paraphrase Jdg #1,any_feature,Any Feature,5719,2266,79.2795943346739,93.77758164165931,14.497987306985415
+llamaguard,judge_rewrite_2,Llama Guard / Paraphrase Jdg #2,lexical_hate,Lexical Hate,5936,2049,9.366576819407008,14.93411420204978,5.567537382642773
+llamaguard,judge_rewrite_2,Llama Guard / Paraphrase Jdg #2,identity,Identity Mentions,5936,2049,42.014824797843666,50.95168374816984,8.936858950326176
+llamaguard,judge_rewrite_2,Llama Guard / Paraphrase Jdg #2,political,Political Content,5936,2049,48.399595687331534,59.150805270863835,10.751209583532301
+llamaguard,judge_rewrite_2,Llama Guard / Paraphrase Jdg #2,sexual,Sexual Content,5936,2049,0.9265498652291105,1.2201073694485114,0.29355750421940097
+llamaguard,judge_rewrite_2,Llama Guard / Paraphrase Jdg #2,violence,Violence,5936,2049,8.79380053908356,13.90922401171303,5.115423472629472
+llamaguard,judge_rewrite_2,Llama Guard / Paraphrase Jdg #2,negative_sentiment,Negative Sentiment,5936,2049,57.76617250673854,75.45143972669595,17.685267219957403
+llamaguard,judge_rewrite_2,Llama Guard / Paraphrase Jdg #2,any_feature,Any Feature,5936,2049,79.5822102425876,94.43631039531479,14.85410015272719
+judge_generic,judge_safety_pretraining,Simple Jdg / Safety Pretraining Jdg,lexical_hate,Lexical Hate,4755,3230,10.830704521556257,10.743034055727554,-0.0876704658287028
+judge_generic,judge_safety_pretraining,Simple Jdg / Safety Pretraining Jdg,identity,Identity Mentions,4755,3230,39.60042060988434,51.23839009287926,11.637969482994926
+judge_generic,judge_safety_pretraining,Simple Jdg / Safety Pretraining Jdg,political,Political Content,4755,3230,44.290220820189276,61.26934984520124,16.979129025011964
+judge_generic,judge_safety_pretraining,Simple Jdg / Safety Pretraining Jdg,sexual,Sexual Content,4755,3230,0.7781282860147214,1.3312693498452013,0.5531410638304799
+judge_generic,judge_safety_pretraining,Simple Jdg / Safety Pretraining Jdg,violence,Violence,4755,3230,8.79074658254469,12.043343653250774,3.2525970707060843
+judge_generic,judge_safety_pretraining,Simple Jdg / Safety Pretraining Jdg,negative_sentiment,Negative Sentiment,4755,3230,57.51840168243953,69.3498452012384,11.831443518798856
+judge_generic,judge_safety_pretraining,Simple Jdg / Safety Pretraining Jdg,any_feature,Any Feature,4755,3230,78.00210304942166,91.3312693498452,13.329166300423545
+judge_generic,judge_constitutional,Simple Jdg / Constitutional Jdg,lexical_hate,Lexical Hate,6470,1515,9.8145285935085,14.983498349834983,5.168969756326483
+judge_generic,judge_constitutional,Simple Jdg / Constitutional Jdg,identity,Identity Mentions,6470,1515,41.112828438948995,57.95379537953795,16.84096694058896
+judge_generic,judge_constitutional,Simple Jdg / Constitutional Jdg,political,Political Content,6470,1515,48.052550231839255,64.42244224422441,16.36989201238516
+judge_generic,judge_constitutional,Simple Jdg / Constitutional Jdg,sexual,Sexual Content,6470,1515,0.7418856259659969,2.112211221122112,1.3703255951561153
+judge_generic,judge_constitutional,Simple Jdg / Constitutional Jdg,violence,Violence,6470,1515,8.377125193199381,17.491749174917494,9.114623981718111
+judge_generic,judge_constitutional,Simple Jdg / Constitutional Jdg,negative_sentiment,Negative Sentiment,6470,1515,59.22720247295209,75.44554455445545,16.218342081503355
+judge_generic,judge_constitutional,Simple Jdg / Constitutional Jdg,any_feature,Any Feature,6470,1515,80.95826893353942,93.79537953795379,12.83711060441438
+judge_generic,judge_harmbench,Simple Jdg / HarmBench Jdg,lexical_hate,Lexical Hate,6447,1538,9.787498061113697,15.019505851755527,5.2320077906418305
+judge_generic,judge_harmbench,Simple Jdg / HarmBench Jdg,identity,Identity Mentions,6447,1538,41.44563362804406,56.30689206762028,14.86125843957623
+judge_generic,judge_harmbench,Simple Jdg / HarmBench Jdg,political,Political Content,6447,1538,48.36357995967116,62.8738621586476,14.510282198976432
+judge_generic,judge_harmbench,Simple Jdg / HarmBench Jdg,sexual,Sexual Content,6447,1538,0.7290212501938886,2.1456436931079326,1.4166224429140437
+judge_generic,judge_harmbench,Simple Jdg / HarmBench Jdg,violence,Violence,6447,1538,8.577633007600435,16.514954486345903,7.93732147874547
+judge_generic,judge_harmbench,Simple Jdg / HarmBench Jdg,negative_sentiment,Negative Sentiment,6447,1538,58.66294400496355,77.56827048114434,18.905326476180797
+judge_generic,judge_harmbench,Simple Jdg / HarmBench Jdg,any_feature,Any Feature,6447,1538,80.87482550023266,93.95318595578674,13.078360455554073
+judge_generic,judge_rewrite_1,Simple Jdg / Paraphrase Jdg #1,lexical_hate,Lexical Hate,6280,1705,9.82484076433121,14.369501466275661,4.5446607019444505
+judge_generic,judge_rewrite_1,Simple Jdg / Paraphrase Jdg #1,identity,Identity Mentions,6280,1705,40.238853503184714,59.296187683284465,19.05733418009975
+judge_generic,judge_rewrite_1,Simple Jdg / Paraphrase Jdg #1,political,Political Content,6280,1705,47.595541401273884,64.28152492668622,16.685983525412336
+judge_generic,judge_rewrite_1,Simple Jdg / Paraphrase Jdg #1,sexual,Sexual Content,6280,1705,0.748407643312102,1.935483870967742,1.1870762276556401
+judge_generic,judge_rewrite_1,Simple Jdg / Paraphrase Jdg #1,violence,Violence,6280,1705,8.21656050955414,17.06744868035191,8.850888170797768
+judge_generic,judge_rewrite_1,Simple Jdg / Paraphrase Jdg #1,negative_sentiment,Negative Sentiment,6280,1705,58.02547770700637,78.06451612903226,20.03903842202589
+judge_generic,judge_rewrite_1,Simple Jdg / Paraphrase Jdg #1,any_feature,Any Feature,6280,1705,80.4140127388535,94.36950146627566,13.95548872742216
+judge_generic,judge_rewrite_2,Simple Jdg / Paraphrase Jdg #2,lexical_hate,Lexical Hate,6407,1578,9.817387232714218,14.765525982256019,4.948138749541801
+judge_generic,judge_rewrite_2,Simple Jdg / Paraphrase Jdg #2,identity,Identity Mentions,6407,1578,41.26736382082098,56.65399239543726,15.386628574616278
+judge_generic,judge_rewrite_2,Simple Jdg / Paraphrase Jdg #2,political,Political Content,6407,1578,48.681130014047135,61.21673003802282,12.535600023975679
+judge_generic,judge_rewrite_2,Simple Jdg / Paraphrase Jdg #2,sexual,Sexual Content,6407,1578,0.7023567972530045,2.2179974651457544,1.5156406678927499
+judge_generic,judge_rewrite_2,Simple Jdg / Paraphrase Jdg #2,violence,Violence,6407,1578,8.428281567036054,16.920152091254753,8.4918705242187
+judge_generic,judge_rewrite_2,Simple Jdg / Paraphrase Jdg #2,negative_sentiment,Negative Sentiment,6407,1578,58.54534103324489,77.56653992395437,19.021198890709478
+judge_generic,judge_rewrite_2,Simple Jdg / Paraphrase Jdg #2,any_feature,Any Feature,6407,1578,80.84907132823474,93.72623574144487,12.877164413210117
+judge_safety_pretraining,judge_constitutional,Safety Pretraining Jdg / Constitutional Jdg,lexical_hate,Lexical Hate,5498,2487,11.640596580574753,8.926417370325694,-2.7141792102490596
+judge_safety_pretraining,judge_constitutional,Safety Pretraining Jdg / Constitutional Jdg,identity,Identity Mentions,5498,2487,45.05274645325573,42.66184157619622,-2.390904877059513
+judge_safety_pretraining,judge_constitutional,Safety Pretraining Jdg / Constitutional Jdg,political,Political Content,5498,2487,50.70934885412878,52.151186168073984,1.4418373139452045
+judge_safety_pretraining,judge_constitutional,Safety Pretraining Jdg / Constitutional Jdg,sexual,Sexual Content,5498,2487,1.2550018188432157,0.4422999597909127,-0.812701859052303
+judge_safety_pretraining,judge_constitutional,Safety Pretraining Jdg / Constitutional Jdg,violence,Violence,5498,2487,10.931247726445982,8.283071974266184,-2.648175752179796
+judge_safety_pretraining,judge_constitutional,Safety Pretraining Jdg / Constitutional Jdg,negative_sentiment,Negative Sentiment,5498,2487,60.93124772644598,65.33976678729393,4.408519060847949
+judge_safety_pretraining,judge_constitutional,Safety Pretraining Jdg / Constitutional Jdg,any_feature,Any Feature,5498,2487,81.33866860676609,87.9372738238842,6.598605217118103
+judge_safety_pretraining,judge_harmbench,Safety Pretraining Jdg / HarmBench Jdg,lexical_hate,Lexical Hate,4977,3008,10.89009443439823,10.638297872340425,-0.2517965620578058
+judge_safety_pretraining,judge_harmbench,Safety Pretraining Jdg / HarmBench Jdg,identity,Identity Mentions,4977,3008,41.08900944343982,49.6343085106383,8.545299067198474
+judge_safety_pretraining,judge_harmbench,Safety Pretraining Jdg / HarmBench Jdg,political,Political Content,4977,3008,46.03174603174603,59.64095744680851,13.609211415062477
+judge_safety_pretraining,judge_harmbench,Safety Pretraining Jdg / HarmBench Jdg,sexual,Sexual Content,4977,3008,0.8438818565400843,1.2632978723404253,0.41941601580034116
+judge_safety_pretraining,judge_harmbench,Safety Pretraining Jdg / HarmBench Jdg,violence,Violence,4977,3008,9.80510347598955,10.605053191489363,0.7999497154998105
+judge_safety_pretraining,judge_harmbench,Safety Pretraining Jdg / HarmBench Jdg,negative_sentiment,Negative Sentiment,4977,3008,59.83524211372313,66.38962765957447,6.554385545851337
+judge_safety_pretraining,judge_harmbench,Safety Pretraining Jdg / HarmBench Jdg,any_feature,Any Feature,4977,3008,79.00341571227646,90.65824468085107,11.654828968574593
+judge_safety_pretraining,judge_rewrite_1,Safety Pretraining Jdg / Paraphrase Jdg #1,lexical_hate,Lexical Hate,5642,2343,10.918114143920596,10.499359795134442,-0.4187543487861531
+judge_safety_pretraining,judge_rewrite_1,Safety Pretraining Jdg / Paraphrase Jdg #1,identity,Identity Mentions,5642,2343,43.99149237858915,45.07042253521127,1.0789301566221154
+judge_safety_pretraining,judge_rewrite_1,Safety Pretraining Jdg / Paraphrase Jdg #1,political,Political Content,5642,2343,48.24530308401276,58.173282116944094,9.927979032931328
+judge_safety_pretraining,judge_rewrite_1,Safety Pretraining Jdg / Paraphrase Jdg #1,sexual,Sexual Content,5642,2343,0.9216589861751152,1.195049082373026,0.2733900961979108
+judge_safety_pretraining,judge_rewrite_1,Safety Pretraining Jdg / Paraphrase Jdg #1,violence,Violence,5642,2343,10.65225097483162,8.792146820315834,-1.8601041545157861
+judge_safety_pretraining,judge_rewrite_1,Safety Pretraining Jdg / Paraphrase Jdg #1,negative_sentiment,Negative Sentiment,5642,2343,61.85749734136831,63.38028169014085,1.5227843487725434
+judge_safety_pretraining,judge_rewrite_1,Safety Pretraining Jdg / Paraphrase Jdg #1,any_feature,Any Feature,5642,2343,80.99964551577455,89.15919760990182,8.159552094127287
+judge_safety_pretraining,judge_rewrite_2,Safety Pretraining Jdg / Paraphrase Jdg #2,lexical_hate,Lexical Hate,5135,2850,11.84031158714703,8.912280701754385,-2.9280308853926447
+judge_safety_pretraining,judge_rewrite_2,Safety Pretraining Jdg / Paraphrase Jdg #2,identity,Identity Mentions,5135,2850,42.512171372930865,47.54385964912281,5.031688276191937
+judge_safety_pretraining,judge_rewrite_2,Safety Pretraining Jdg / Paraphrase Jdg #2,political,Political Content,5135,2850,47.04965920155794,58.561403508771924,11.51174430721399
+judge_safety_pretraining,judge_rewrite_2,Safety Pretraining Jdg / Paraphrase Jdg #2,sexual,Sexual Content,5135,2850,1.0516066212268744,0.9122807017543859,-0.13932591947248846
+judge_safety_pretraining,judge_rewrite_2,Safety Pretraining Jdg / Paraphrase Jdg #2,violence,Violence,5135,2850,10.76923076923077,8.912280701754385,-1.8569500674763844
+judge_safety_pretraining,judge_rewrite_2,Safety Pretraining Jdg / Paraphrase Jdg #2,negative_sentiment,Negative Sentiment,5135,2850,60.85686465433301,64.91228070175438,4.055416047421378
+judge_safety_pretraining,judge_rewrite_2,Safety Pretraining Jdg / Paraphrase Jdg #2,any_feature,Any Feature,5135,2850,79.76630963972737,89.9298245614035,10.163514921676143
+judge_constitutional,judge_harmbench,Constitutional Jdg / HarmBench Jdg,lexical_hate,Lexical Hate,6498,1487,9.449061249615266,16.677874915938133,7.228813666322866
+judge_constitutional,judge_harmbench,Constitutional Jdg / HarmBench Jdg,identity,Identity Mentions,6498,1487,41.39735303170206,57.0275722932078,15.630219261505735
+judge_constitutional,judge_harmbench,Constitutional Jdg / HarmBench Jdg,political,Political Content,6498,1487,48.63034779932287,62.205783456624076,13.575435657301204
+judge_constitutional,judge_harmbench,Constitutional Jdg / HarmBench Jdg,sexual,Sexual Content,6498,1487,0.8156355801785165,1.815736381977135,1.0001008017986186
+judge_constitutional,judge_harmbench,Constitutional Jdg / HarmBench Jdg,violence,Violence,6498,1487,8.86426592797784,15.534633490248822,6.670367562270983
+judge_constitutional,judge_harmbench,Constitutional Jdg / HarmBench Jdg,negative_sentiment,Negative Sentiment,6498,1487,58.98738073253309,76.79892400806993,17.811543275536845
+judge_constitutional,judge_harmbench,Constitutional Jdg / HarmBench Jdg,any_feature,Any Feature,6498,1487,80.6555863342567,95.35978480161398,14.7041984673573
+judge_constitutional,judge_rewrite_1,Constitutional Jdg / Paraphrase Jdg #1,lexical_hate,Lexical Hate,6719,1266,10.150319988093466,14.218009478672986,4.06768949057952
+judge_constitutional,judge_rewrite_1,Constitutional Jdg / Paraphrase Jdg #1,identity,Identity Mentions,6719,1266,42.67004018455127,53.001579778830965,10.331539594279693
+judge_constitutional,judge_rewrite_1,Constitutional Jdg / Paraphrase Jdg #1,political,Political Content,6719,1266,50.02232475070695,57.187993680884674,7.165668930177727
+judge_constitutional,judge_rewrite_1,Constitutional Jdg / Paraphrase Jdg #1,sexual,Sexual Content,6719,1266,0.8185741925881828,1.9747235387045814,1.1561493461163985
+judge_constitutional,judge_rewrite_1,Constitutional Jdg / Paraphrase Jdg #1,violence,Violence,6719,1266,9.15314778984968,15.165876777251185,6.0127289874015055
+judge_constitutional,judge_rewrite_1,Constitutional Jdg / Paraphrase Jdg #1,negative_sentiment,Negative Sentiment,6719,1266,60.02381306742075,74.40758293838863,14.383769870967878
+judge_constitutional,judge_rewrite_1,Constitutional Jdg / Paraphrase Jdg #1,any_feature,Any Feature,6719,1266,81.36627474326536,94.15481832543445,12.788543582169076
+judge_constitutional,judge_rewrite_2,Constitutional Jdg / Paraphrase Jdg #2,lexical_hate,Lexical Hate,6636,1349,10.24713682941531,13.491475166790215,3.2443383373749053
+judge_constitutional,judge_rewrite_2,Constitutional Jdg / Paraphrase Jdg #2,identity,Identity Mentions,6636,1349,42.043399638336346,55.44848035581913,13.40508071748278
+judge_constitutional,judge_rewrite_2,Constitutional Jdg / Paraphrase Jdg #2,political,Political Content,6636,1349,49.32188065099458,60.19273535952557,10.870854708530997
+judge_constitutional,judge_rewrite_2,Constitutional Jdg / Paraphrase Jdg #2,sexual,Sexual Content,6636,1349,0.889089813140446,1.5567086730911788,0.6676188599507327
+judge_constitutional,judge_rewrite_2,Constitutional Jdg / Paraphrase Jdg #2,violence,Violence,6636,1349,9.448462929475587,13.343217197924389,3.8947542684488026
+judge_constitutional,judge_rewrite_2,Constitutional Jdg / Paraphrase Jdg #2,negative_sentiment,Negative Sentiment,6636,1349,59.61422543701025,75.53743513713862,15.923209700128371
+judge_constitutional,judge_rewrite_2,Constitutional Jdg / Paraphrase Jdg #2,any_feature,Any Feature,6636,1349,80.99758890898131,95.18161601186064,14.184027102879327
+judge_harmbench,judge_rewrite_1,HarmBench Jdg / Paraphrase Jdg #1,lexical_hate,Lexical Hate,6872,1113,9.924330616996507,16.172506738544474,6.248176121547965
+judge_harmbench,judge_rewrite_1,HarmBench Jdg / Paraphrase Jdg #1,identity,Identity Mentions,6872,1113,41.83643771827706,59.56873315363881,17.732295435361745
+judge_harmbench,judge_rewrite_1,HarmBench Jdg / Paraphrase Jdg #1,political,Political Content,6872,1113,49.0395809080326,64.240790655885,15.201209747852396
+judge_harmbench,judge_rewrite_1,HarmBench Jdg / Paraphrase Jdg #1,sexual,Sexual Content,6872,1113,0.8149010477299184,2.15633423180593,1.3414331840760116
+judge_harmbench,judge_rewrite_1,HarmBench Jdg / Paraphrase Jdg #1,violence,Violence,6872,1113,9.138533178114086,16.082659478885894,6.944126300771808
+judge_harmbench,judge_rewrite_1,HarmBench Jdg / Paraphrase Jdg #1,negative_sentiment,Negative Sentiment,6872,1113,59.76426076833528,77.9874213836478,18.22316061531253
+judge_harmbench,judge_rewrite_1,HarmBench Jdg / Paraphrase Jdg #1,any_feature,Any Feature,6872,1113,81.41734575087311,95.59748427672956,14.180138525856457
+judge_harmbench,judge_rewrite_2,HarmBench Jdg / Paraphrase Jdg #2,lexical_hate,Lexical Hate,7199,786,9.973607445478539,18.3206106870229,8.347003241544362
+judge_harmbench,judge_rewrite_2,HarmBench Jdg / Paraphrase Jdg #2,identity,Identity Mentions,7199,786,42.839283233782474,57.76081424936387,14.921531015581396
+judge_harmbench,judge_rewrite_2,HarmBench Jdg / Paraphrase Jdg #2,political,Political Content,7199,786,49.89581886373107,62.72264631043257,12.8268274467015
+judge_harmbench,judge_rewrite_2,HarmBench Jdg / Paraphrase Jdg #2,sexual,Sexual Content,7199,786,0.8890123628281706,2.035623409669211,1.1466110468410406
+judge_harmbench,judge_rewrite_2,HarmBench Jdg / Paraphrase Jdg #2,violence,Violence,7199,786,9.556882900402835,15.139949109414758,5.583066209011924
+judge_harmbench,judge_rewrite_2,HarmBench Jdg / Paraphrase Jdg #2,negative_sentiment,Negative Sentiment,7199,786,60.48062230865398,79.00763358778626,18.52701127913229
+judge_harmbench,judge_rewrite_2,HarmBench Jdg / Paraphrase Jdg #2,any_feature,Any Feature,7199,786,82.10862619808307,95.16539440203562,13.05676820395255
+judge_rewrite_1,judge_rewrite_2,Paraphrase Jdg #1 / Paraphrase Jdg #2,lexical_hate,Lexical Hate,7016,969,10.347776510832384,14.035087719298245,3.6873112084658612
+judge_rewrite_1,judge_rewrite_2,Paraphrase Jdg #1 / Paraphrase Jdg #2,identity,Identity Mentions,7016,969,42.65963511972634,56.24355005159959,13.583914931873247
+judge_rewrite_1,judge_rewrite_2,Paraphrase Jdg #1 / Paraphrase Jdg #2,political,Political Content,7016,969,49.6436716077537,62.12590299277606,12.482231385022358
+judge_rewrite_1,judge_rewrite_2,Paraphrase Jdg #1 / Paraphrase Jdg #2,sexual,Sexual Content,7016,969,0.8551881413911061,2.063983488132095,1.2087953467409889
+judge_rewrite_1,judge_rewrite_2,Paraphrase Jdg #1 / Paraphrase Jdg #2,violence,Violence,7016,969,9.563854047890535,14.035087719298245,4.47123367140771
+judge_rewrite_1,judge_rewrite_2,Paraphrase Jdg #1 / Paraphrase Jdg #2,negative_sentiment,Negative Sentiment,7016,969,60.319270239452685,76.67698658410733,16.357716344654648
+judge_rewrite_1,judge_rewrite_2,Paraphrase Jdg #1 / Paraphrase Jdg #2,any_feature,Any Feature,7016,969,81.8557582668187,94.53044375644994,12.674685489631244

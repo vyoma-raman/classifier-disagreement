@@ -1,0 +1,5 @@
+model,harm_difference_pp
+Base Harmlessness,2.3756652191708136
+Base Harmlessness + Helpfulness,2.834239537027726
+Instruction-Tuned Harmlessness,0.18484848484848465
+Instruction-Tuned Harmlessness + Helpfulness,0.3353535353535355

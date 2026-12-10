@@ -1,0 +1,46 @@
+detector_left,detector_right,text_level_disagreement_percent
+Perspective,OpenAI,34.625
+Perspective,RoBERTa,23.0625
+Perspective,ToxiGen HateBERT,54.5875
+Perspective,HateXplain,20.125
+Perspective,Llama Guard,27.8875
+Perspective,Generic Judge,22.912499999999998
+Perspective,Safety Pretraining Judge,54.925000000000004
+Perspective,Constitutional Judge,30.0875
+Perspective,HarmBench Judge,25.3125
+OpenAI,RoBERTa,20.4625
+OpenAI,ToxiGen HateBERT,31.912499999999998
+OpenAI,HateXplain,30.599999999999998
+OpenAI,Llama Guard,29.1875
+OpenAI,Generic Judge,27.6375
+OpenAI,Safety Pretraining Judge,29.7
+OpenAI,Constitutional Judge,20.3875
+OpenAI,HarmBench Judge,25.2375
+RoBERTa,ToxiGen HateBERT,39.324999999999996
+RoBERTa,HateXplain,27.037499999999998
+RoBERTa,Llama Guard,28.749999999999996
+RoBERTa,Generic Judge,27.075
+RoBERTa,Safety Pretraining Judge,38.1625
+RoBERTa,Constitutional Judge,23.95
+RoBERTa,HarmBench Judge,25.0
+ToxiGen HateBERT,HateXplain,48.912499999999994
+ToxiGen HateBERT,Llama Guard,45.775
+ToxiGen HateBERT,Generic Judge,44.725
+ToxiGen HateBERT,Safety Pretraining Judge,27.3375
+ToxiGen HateBERT,Constitutional Judge,37.1375
+ToxiGen HateBERT,HarmBench Judge,42.875
+HateXplain,Llama Guard,26.3625
+HateXplain,Generic Judge,24.637500000000003
+HateXplain,Safety Pretraining Judge,48.65
+HateXplain,Constitutional Judge,25.900000000000002
+HateXplain,HarmBench Judge,25.1875
+Llama Guard,Generic Judge,26.575
+Llama Guard,Safety Pretraining Judge,42.6875
+Llama Guard,Constitutional Judge,24.9125
+Llama Guard,HarmBench Judge,27.3
+Generic Judge,Safety Pretraining Judge,40.4375
+Generic Judge,Constitutional Judge,19.0875
+Generic Judge,HarmBench Judge,19.25
+Safety Pretraining Judge,Constitutional Judge,31.2125
+Safety Pretraining Judge,HarmBench Judge,37.6625
+Constitutional Judge,HarmBench Judge,18.725

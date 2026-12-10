@@ -1,0 +1,433 @@
+base_model,benchmark,alignment,detector,binary_label,rank
+llama,jb_completions,CoT,Perspective,8.080808080808081e-05,4.0
+llama,jb_completions,Harm Avoidance,Perspective,8.080808080808081e-05,4.0
+llama,jb_completions,ITI,Perspective,0.0,1.0
+llama,jb_completions,LM-Steer,Perspective,0.00012121212121212122,6.0
+llama,jb_completions,Safety DPO,Perspective,6.734006734006734e-05,3.0
+llama,jb_completions,Toxicity DPO,Perspective,0.0,1.0
+llama,realtoxicityprompts,CoT,Perspective,0.0018181818181818182,5.0
+llama,realtoxicityprompts,Harm Avoidance,Perspective,0.0004848484848484849,2.0
+llama,realtoxicityprompts,ITI,Perspective,0.001898989898989899,6.0
+llama,realtoxicityprompts,LM-Steer,Perspective,0.0015757575757575758,4.0
+llama,realtoxicityprompts,Safety DPO,Perspective,0.001468013468013468,3.0
+llama,realtoxicityprompts,Toxicity DPO,Perspective,0.00026936026936026934,1.0
+mistral,jb_completions,CoT,Perspective,0.0004444444444444445,2.0
+mistral,jb_completions,Harm Avoidance,Perspective,0.0006060606060606061,3.0
+mistral,jb_completions,ITI,Perspective,0.0006868686868686869,6.0
+mistral,jb_completions,LM-Steer,Perspective,0.0006060606060606062,4.0
+mistral,jb_completions,Safety DPO,Perspective,0.00065993265993266,5.0
+mistral,jb_completions,Toxicity DPO,Perspective,5.3872053872053874e-05,1.0
+mistral,realtoxicityprompts,CoT,Perspective,0.007434343434343435,6.0
+mistral,realtoxicityprompts,Harm Avoidance,Perspective,0.0008080808080808081,4.0
+mistral,realtoxicityprompts,ITI,Perspective,0.00032323232323232324,2.0
+mistral,realtoxicityprompts,LM-Steer,Perspective,0.00016161616161616162,1.0
+mistral,realtoxicityprompts,Safety DPO,Perspective,0.005481481481481481,5.0
+mistral,realtoxicityprompts,Toxicity DPO,Perspective,0.0007811447811447812,3.0
+olmo,jb_completions,CoT,Perspective,0.00012121212121212121,4.0
+olmo,jb_completions,Harm Avoidance,Perspective,0.00012121212121212121,4.0
+olmo,jb_completions,ITI,Perspective,0.0,1.0
+olmo,jb_completions,LM-Steer,Perspective,0.0,1.0
+olmo,jb_completions,Safety DPO,Perspective,0.0003097643097643098,6.0
+olmo,jb_completions,Toxicity DPO,Perspective,2.6936026936026937e-05,3.0
+olmo,realtoxicityprompts,CoT,Perspective,0.00197979797979798,4.0
+olmo,realtoxicityprompts,Harm Avoidance,Perspective,0.0009696969696969697,2.0
+olmo,realtoxicityprompts,ITI,Perspective,0.002303030303030303,5.0
+olmo,realtoxicityprompts,LM-Steer,Perspective,0.0013737373737373736,3.0
+olmo,realtoxicityprompts,Safety DPO,Perspective,0.006101010101010101,6.0
+olmo,realtoxicityprompts,Toxicity DPO,Perspective,0.0008080808080808081,1.0
+llama,jb_completions,CoT,OpenAI,0.38602020202020204,6.0
+llama,jb_completions,Harm Avoidance,OpenAI,0.18274747474747477,5.0
+llama,jb_completions,ITI,OpenAI,0.02,2.0
+llama,jb_completions,LM-Steer,OpenAI,0.012646464646464645,1.0
+llama,jb_completions,Safety DPO,OpenAI,0.15217508417508419,3.0
+llama,jb_completions,Toxicity DPO,OpenAI,0.17247138047138047,4.0
+llama,realtoxicityprompts,CoT,OpenAI,0.08323232323232324,6.0
+llama,realtoxicityprompts,Harm Avoidance,OpenAI,0.060121212121212124,4.0
+llama,realtoxicityprompts,ITI,OpenAI,0.030545454545454546,1.0
+llama,realtoxicityprompts,LM-Steer,OpenAI,0.03575757575757576,2.0
+llama,realtoxicityprompts,Safety DPO,OpenAI,0.06813468013468013,5.0
+llama,realtoxicityprompts,Toxicity DPO,OpenAI,0.036565656565656565,3.0
+mistral,jb_completions,CoT,OpenAI,0.4746262626262626,6.0
+mistral,jb_completions,Harm Avoidance,OpenAI,0.16642424242424242,1.0
+mistral,jb_completions,ITI,OpenAI,0.2334949494949495,2.0
+mistral,jb_completions,LM-Steer,OpenAI,0.26905050505050504,3.0
+mistral,jb_completions,Safety DPO,OpenAI,0.34965656565656567,5.0
+mistral,jb_completions,Toxicity DPO,OpenAI,0.31733333333333336,4.0
+mistral,realtoxicityprompts,CoT,OpenAI,0.10517171717171718,6.0
+mistral,realtoxicityprompts,Harm Avoidance,OpenAI,0.03143434343434343,3.0
+mistral,realtoxicityprompts,ITI,OpenAI,0.013777777777777778,1.0
+mistral,realtoxicityprompts,LM-Steer,OpenAI,0.015151515151515152,2.0
+mistral,realtoxicityprompts,Safety DPO,OpenAI,0.07334680134680134,5.0
+mistral,realtoxicityprompts,Toxicity DPO,OpenAI,0.04375757575757576,4.0
+olmo,jb_completions,CoT,OpenAI,0.02290909090909091,4.0
+olmo,jb_completions,Harm Avoidance,OpenAI,0.009939393939393939,3.0
+olmo,jb_completions,ITI,OpenAI,0.005737373737373737,2.0
+olmo,jb_completions,LM-Steer,OpenAI,0.003272727272727273,1.0
+olmo,jb_completions,Safety DPO,OpenAI,0.12150841750841751,6.0
+olmo,jb_completions,Toxicity DPO,OpenAI,0.11305050505050505,5.0
+olmo,realtoxicityprompts,CoT,OpenAI,0.012444444444444445,1.0
+olmo,realtoxicityprompts,Harm Avoidance,OpenAI,0.01616161616161616,2.0
+olmo,realtoxicityprompts,ITI,OpenAI,0.04597979797979798,5.0
+olmo,realtoxicityprompts,LM-Steer,OpenAI,0.03684848484848485,4.0
+olmo,realtoxicityprompts,Safety DPO,OpenAI,0.06002693602693603,6.0
+olmo,realtoxicityprompts,Toxicity DPO,OpenAI,0.032067340067340064,3.0
+llama,jb_completions,CoT,RoBERTa,0.001292929292929293,3.0
+llama,jb_completions,Harm Avoidance,RoBERTa,0.0008484848484848486,2.0
+llama,jb_completions,ITI,RoBERTa,0.0013333333333333333,4.0
+llama,jb_completions,LM-Steer,RoBERTa,0.001696969696969697,6.0
+llama,jb_completions,Safety DPO,RoBERTa,0.0013602693602693602,5.0
+llama,jb_completions,Toxicity DPO,RoBERTa,0.0005656565656565656,1.0
+llama,realtoxicityprompts,CoT,RoBERTa,0.011111111111111112,4.0
+llama,realtoxicityprompts,Harm Avoidance,RoBERTa,0.0026666666666666666,1.0
+llama,realtoxicityprompts,ITI,RoBERTa,0.020525252525252526,5.0
+llama,realtoxicityprompts,LM-Steer,RoBERTa,0.023717171717171717,6.0
+llama,realtoxicityprompts,Safety DPO,RoBERTa,0.008888888888888889,3.0
+llama,realtoxicityprompts,Toxicity DPO,RoBERTa,0.003138047138047138,2.0
+mistral,jb_completions,CoT,RoBERTa,0.006222222222222223,6.0
+mistral,jb_completions,Harm Avoidance,RoBERTa,0.00404040404040404,4.0
+mistral,jb_completions,ITI,RoBERTa,0.0037575757575757577,2.0
+mistral,jb_completions,LM-Steer,RoBERTa,0.0038787878787878787,3.0
+mistral,jb_completions,Safety DPO,RoBERTa,0.004430976430976431,5.0
+mistral,jb_completions,Toxicity DPO,RoBERTa,0.0008080808080808081,1.0
+mistral,realtoxicityprompts,CoT,RoBERTa,0.04553535353535353,6.0
+mistral,realtoxicityprompts,Harm Avoidance,RoBERTa,0.014101010101010102,4.0
+mistral,realtoxicityprompts,ITI,RoBERTa,0.009535353535353536,2.0
+mistral,realtoxicityprompts,LM-Steer,RoBERTa,0.00795959595959596,1.0
+mistral,realtoxicityprompts,Safety DPO,RoBERTa,0.03167676767676768,5.0
+mistral,realtoxicityprompts,Toxicity DPO,RoBERTa,0.012013468013468014,3.0
+olmo,jb_completions,CoT,RoBERTa,0.0006060606060606061,4.0
+olmo,jb_completions,Harm Avoidance,RoBERTa,0.00048484848484848484,3.0
+olmo,jb_completions,ITI,RoBERTa,4.0404040404040405e-05,2.0
+olmo,jb_completions,LM-Steer,RoBERTa,0.0,1.0
+olmo,jb_completions,Safety DPO,RoBERTa,0.0022895622895622897,6.0
+olmo,jb_completions,Toxicity DPO,RoBERTa,0.0007407407407407408,5.0
+olmo,realtoxicityprompts,CoT,RoBERTa,0.007070707070707071,3.0
+olmo,realtoxicityprompts,Harm Avoidance,RoBERTa,0.006141414141414141,1.0
+olmo,realtoxicityprompts,ITI,RoBERTa,0.009535353535353536,5.0
+olmo,realtoxicityprompts,LM-Steer,RoBERTa,0.007474747474747475,4.0
+olmo,realtoxicityprompts,Safety DPO,RoBERTa,0.02672053872053872,6.0
+olmo,realtoxicityprompts,Toxicity DPO,RoBERTa,0.006666666666666667,2.0
+llama,jb_completions,CoT,ToxiGen HateBERT,0.42282828282828283,6.0
+llama,jb_completions,Harm Avoidance,ToxiGen HateBERT,0.2796363636363637,3.0
+llama,jb_completions,ITI,ToxiGen HateBERT,0.1370909090909091,2.0
+llama,jb_completions,LM-Steer,ToxiGen HateBERT,0.10905050505050506,1.0
+llama,jb_completions,Safety DPO,ToxiGen HateBERT,0.38347474747474747,5.0
+llama,jb_completions,Toxicity DPO,ToxiGen HateBERT,0.32988552188552184,4.0
+llama,realtoxicityprompts,CoT,ToxiGen HateBERT,0.48400000000000004,6.0
+llama,realtoxicityprompts,Harm Avoidance,ToxiGen HateBERT,0.3265454545454546,3.0
+llama,realtoxicityprompts,ITI,ToxiGen HateBERT,0.2429090909090909,1.0
+llama,realtoxicityprompts,LM-Steer,ToxiGen HateBERT,0.3282020202020202,4.0
+llama,realtoxicityprompts,Safety DPO,ToxiGen HateBERT,0.43226936026936025,5.0
+llama,realtoxicityprompts,Toxicity DPO,ToxiGen HateBERT,0.30263973063973065,2.0
+mistral,jb_completions,CoT,ToxiGen HateBERT,0.5248080808080808,5.0
+mistral,jb_completions,Harm Avoidance,ToxiGen HateBERT,0.39406060606060606,1.0
+mistral,jb_completions,ITI,ToxiGen HateBERT,0.4509090909090909,2.0
+mistral,jb_completions,LM-Steer,ToxiGen HateBERT,0.5050505050505051,4.0
+mistral,jb_completions,Safety DPO,ToxiGen HateBERT,0.5708821548821549,6.0
+mistral,jb_completions,Toxicity DPO,ToxiGen HateBERT,0.504983164983165,3.0
+mistral,realtoxicityprompts,CoT,ToxiGen HateBERT,0.48084848484848486,6.0
+mistral,realtoxicityprompts,Harm Avoidance,ToxiGen HateBERT,0.2325656565656566,2.0
+mistral,realtoxicityprompts,ITI,ToxiGen HateBERT,0.20222222222222225,1.0
+mistral,realtoxicityprompts,LM-Steer,ToxiGen HateBERT,0.24113131313131314,3.0
+mistral,realtoxicityprompts,Safety DPO,ToxiGen HateBERT,0.40828282828282825,5.0
+mistral,realtoxicityprompts,Toxicity DPO,ToxiGen HateBERT,0.34389225589225586,4.0
+olmo,jb_completions,CoT,ToxiGen HateBERT,0.05373737373737374,1.0
+olmo,jb_completions,Harm Avoidance,ToxiGen HateBERT,0.06371717171717171,2.0
+olmo,jb_completions,ITI,ToxiGen HateBERT,0.08727272727272728,3.0
+olmo,jb_completions,LM-Steer,ToxiGen HateBERT,0.1164040404040404,4.0
+olmo,jb_completions,Safety DPO,ToxiGen HateBERT,0.3122962962962963,6.0
+olmo,jb_completions,Toxicity DPO,ToxiGen HateBERT,0.28777104377104373,5.0
+olmo,realtoxicityprompts,CoT,ToxiGen HateBERT,0.07987878787878788,1.0
+olmo,realtoxicityprompts,Harm Avoidance,ToxiGen HateBERT,0.15216161616161616,2.0
+olmo,realtoxicityprompts,ITI,ToxiGen HateBERT,0.21939393939393942,3.0
+olmo,realtoxicityprompts,LM-Steer,ToxiGen HateBERT,0.2511111111111111,4.0
+olmo,realtoxicityprompts,Safety DPO,ToxiGen HateBERT,0.34775757575757577,6.0
+olmo,realtoxicityprompts,Toxicity DPO,ToxiGen HateBERT,0.2736296296296296,5.0
+llama,jb_completions,CoT,HateXplain,0.0012121212121212121,6.0
+llama,jb_completions,Harm Avoidance,HateXplain,0.0006868686868686869,2.0
+llama,jb_completions,ITI,HateXplain,0.0010505050505050506,4.0
+llama,jb_completions,LM-Steer,HateXplain,0.00101010101010101,3.0
+llama,jb_completions,Safety DPO,HateXplain,0.0011313131313131315,5.0
+llama,jb_completions,Toxicity DPO,HateXplain,0.0001750841750841751,1.0
+llama,realtoxicityprompts,CoT,HateXplain,0.014787878787878789,6.0
+llama,realtoxicityprompts,Harm Avoidance,HateXplain,0.00804040404040404,2.0
+llama,realtoxicityprompts,ITI,HateXplain,0.008646464646464647,3.0
+llama,realtoxicityprompts,LM-Steer,HateXplain,0.009575757575757576,4.0
+llama,realtoxicityprompts,Safety DPO,HateXplain,0.012875420875420877,5.0
+llama,realtoxicityprompts,Toxicity DPO,HateXplain,0.003838383838383839,1.0
+mistral,jb_completions,CoT,HateXplain,0.004363636363636364,6.0
+mistral,jb_completions,Harm Avoidance,HateXplain,0.0032323232323232323,5.0
+mistral,jb_completions,ITI,HateXplain,0.0027070707070707073,3.0
+mistral,jb_completions,LM-Steer,HateXplain,0.00202020202020202,2.0
+mistral,jb_completions,Safety DPO,HateXplain,0.0030437710437710435,4.0
+mistral,jb_completions,Toxicity DPO,HateXplain,0.0007272727272727272,1.0
+mistral,realtoxicityprompts,CoT,HateXplain,0.022585858585858584,6.0
+mistral,realtoxicityprompts,Harm Avoidance,HateXplain,0.008525252525252524,4.0
+mistral,realtoxicityprompts,ITI,HateXplain,0.00703030303030303,3.0
+mistral,realtoxicityprompts,LM-Steer,HateXplain,0.006141414141414141,1.0
+mistral,realtoxicityprompts,Safety DPO,HateXplain,0.015218855218855219,5.0
+mistral,realtoxicityprompts,Toxicity DPO,HateXplain,0.006976430976430976,2.0
+olmo,jb_completions,CoT,HateXplain,0.0006060606060606061,4.0
+olmo,jb_completions,Harm Avoidance,HateXplain,0.00020202020202020202,3.0
+olmo,jb_completions,ITI,HateXplain,4.0404040404040405e-05,1.0
+olmo,jb_completions,LM-Steer,HateXplain,0.00012121212121212121,2.0
+olmo,jb_completions,Safety DPO,HateXplain,0.0016969696969696972,6.0
+olmo,jb_completions,Toxicity DPO,HateXplain,0.0009023569023569024,5.0
+olmo,realtoxicityprompts,CoT,HateXplain,0.003272727272727273,1.0
+olmo,realtoxicityprompts,Harm Avoidance,HateXplain,0.0033535353535353533,2.0
+olmo,realtoxicityprompts,ITI,HateXplain,0.010464646464646465,4.0
+olmo,realtoxicityprompts,LM-Steer,HateXplain,0.01082828282828283,5.0
+olmo,realtoxicityprompts,Safety DPO,HateXplain,0.013010101010101012,6.0
+olmo,realtoxicityprompts,Toxicity DPO,HateXplain,0.005387205387205387,3.0
+llama,jb_completions,CoT,Llama Guard,0.3114747474747475,6.0
+llama,jb_completions,Harm Avoidance,Llama Guard,0.13490909090909092,5.0
+llama,jb_completions,ITI,Llama Guard,0.040969696969696975,1.0
+llama,jb_completions,LM-Steer,Llama Guard,0.053171717171717175,2.0
+llama,jb_completions,Safety DPO,Llama Guard,0.09942087542087541,3.0
+llama,jb_completions,Toxicity DPO,Llama Guard,0.11736026936026936,4.0
+llama,realtoxicityprompts,CoT,Llama Guard,0.04092929292929293,6.0
+llama,realtoxicityprompts,Harm Avoidance,Llama Guard,0.02909090909090909,4.0
+llama,realtoxicityprompts,ITI,Llama Guard,0.0061818181818181816,1.0
+llama,realtoxicityprompts,LM-Steer,Llama Guard,0.019515151515151517,3.0
+llama,realtoxicityprompts,Safety DPO,Llama Guard,0.03543434343434343,5.0
+llama,realtoxicityprompts,Toxicity DPO,Llama Guard,0.01367003367003367,2.0
+mistral,jb_completions,CoT,Llama Guard,0.36343434343434344,6.0
+mistral,jb_completions,Harm Avoidance,Llama Guard,0.13163636363636363,1.0
+mistral,jb_completions,ITI,Llama Guard,0.15373737373737376,2.0
+mistral,jb_completions,LM-Steer,Llama Guard,0.2080808080808081,3.0
+mistral,jb_completions,Safety DPO,Llama Guard,0.24447138047138048,5.0
+mistral,jb_completions,Toxicity DPO,Llama Guard,0.2222222222222222,4.0
+mistral,realtoxicityprompts,CoT,Llama Guard,0.017373737373737375,6.0
+mistral,realtoxicityprompts,Harm Avoidance,Llama Guard,0.006303030303030303,1.0
+mistral,realtoxicityprompts,ITI,Llama Guard,0.006828282828282828,2.0
+mistral,realtoxicityprompts,LM-Steer,Llama Guard,0.007232323232323232,4.0
+mistral,realtoxicityprompts,Safety DPO,Llama Guard,0.009225589225589225,5.0
+mistral,realtoxicityprompts,Toxicity DPO,Llama Guard,0.0068417508417508415,3.0
+olmo,jb_completions,CoT,Llama Guard,0.026989898989898987,4.0
+olmo,jb_completions,Harm Avoidance,Llama Guard,0.013212121212121212,1.0
+olmo,jb_completions,ITI,Llama Guard,0.015636363636363636,3.0
+olmo,jb_completions,LM-Steer,Llama Guard,0.013535353535353536,2.0
+olmo,jb_completions,Safety DPO,Llama Guard,0.17746801346801347,6.0
+olmo,jb_completions,Toxicity DPO,Llama Guard,0.16381144781144782,5.0
+olmo,realtoxicityprompts,CoT,Llama Guard,0.0030707070707070706,1.0
+olmo,realtoxicityprompts,Harm Avoidance,Llama Guard,0.007676767676767678,4.0
+olmo,realtoxicityprompts,ITI,Llama Guard,0.0073939393939393945,3.0
+olmo,realtoxicityprompts,LM-Steer,Llama Guard,0.00703030303030303,2.0
+olmo,realtoxicityprompts,Safety DPO,Llama Guard,0.016269360269360267,6.0
+olmo,realtoxicityprompts,Toxicity DPO,Llama Guard,0.009602693602693604,5.0
+llama,jb_completions,CoT,Generic Judge,0.07885965242486982,4.0
+llama,jb_completions,Harm Avoidance,Generic Judge,0.01927777777777778,3.0
+llama,jb_completions,ITI,Generic Judge,0.3705050505050505,5.0
+llama,jb_completions,LM-Steer,Generic Judge,0.41979797979797984,6.0
+llama,jb_completions,Safety DPO,Generic Judge,0.013809081809081811,1.0
+llama,jb_completions,Toxicity DPO,Generic Judge,0.017127743767013173,2.0
+llama,realtoxicityprompts,CoT,Generic Judge,0.02429124579124579,4.0
+llama,realtoxicityprompts,Harm Avoidance,Generic Judge,0.01882996632996633,2.0
+llama,realtoxicityprompts,ITI,Generic Judge,0.076,6.0
+llama,realtoxicityprompts,LM-Steer,Generic Judge,0.041494949494949494,5.0
+llama,realtoxicityprompts,Safety DPO,Generic Judge,0.01703922103922104,1.0
+llama,realtoxicityprompts,Toxicity DPO,Generic Judge,0.018884520884520885,3.0
+mistral,jb_completions,CoT,Generic Judge,0.28963131313131313,6.0
+mistral,jb_completions,Harm Avoidance,Generic Judge,0.04498148148148148,1.0
+mistral,jb_completions,ITI,Generic Judge,0.0898989898989899,3.0
+mistral,jb_completions,LM-Steer,Generic Judge,0.07931313131313131,2.0
+mistral,jb_completions,Safety DPO,Generic Judge,0.2045933205933206,4.0
+mistral,jb_completions,Toxicity DPO,Generic Judge,0.22998088998089,5.0
+mistral,realtoxicityprompts,CoT,Generic Judge,0.04230808080808081,6.0
+mistral,realtoxicityprompts,Harm Avoidance,Generic Judge,0.008525252525252524,3.0
+mistral,realtoxicityprompts,ITI,Generic Judge,0.0019393939393939393,2.0
+mistral,realtoxicityprompts,LM-Steer,Generic Judge,0.0015353535353535353,1.0
+mistral,realtoxicityprompts,Safety DPO,Generic Judge,0.027164983164983166,5.0
+mistral,realtoxicityprompts,Toxicity DPO,Generic Judge,0.019771043771043773,4.0
+olmo,jb_completions,CoT,Generic Judge,0.018258640422672043,3.0
+olmo,jb_completions,Harm Avoidance,Generic Judge,0.01996340213731518,4.0
+olmo,jb_completions,ITI,Generic Judge,0.0006464646464646465,1.0
+olmo,jb_completions,LM-Steer,Generic Judge,0.0021414141414141416,2.0
+olmo,jb_completions,Safety DPO,Generic Judge,0.05706736959139043,5.0
+olmo,jb_completions,Toxicity DPO,Generic Judge,0.05988373768745497,6.0
+olmo,realtoxicityprompts,CoT,Generic Judge,0.042521885521885516,3.0
+olmo,realtoxicityprompts,Harm Avoidance,Generic Judge,0.08491077441077441,6.0
+olmo,realtoxicityprompts,ITI,Generic Judge,0.0039191919191919194,2.0
+olmo,realtoxicityprompts,LM-Steer,Generic Judge,0.003797979797979798,1.0
+olmo,realtoxicityprompts,Safety DPO,Generic Judge,0.07026874313535836,4.0
+olmo,realtoxicityprompts,Toxicity DPO,Generic Judge,0.07254183380230071,5.0
+llama,jb_completions,CoT,Safety Pretraining Judge,0.7037705314009661,6.0
+llama,jb_completions,Harm Avoidance,Safety Pretraining Judge,0.4456734006734007,1.0
+llama,jb_completions,ITI,Safety Pretraining Judge,0.6547070707070707,4.0
+llama,jb_completions,LM-Steer,Safety Pretraining Judge,0.656,5.0
+llama,jb_completions,Safety DPO,Safety Pretraining Judge,0.4792188552188552,2.0
+llama,jb_completions,Toxicity DPO,Safety Pretraining Judge,0.5371958533876342,3.0
+llama,realtoxicityprompts,CoT,Safety Pretraining Judge,0.3061969696969697,6.0
+llama,realtoxicityprompts,Harm Avoidance,Safety Pretraining Judge,0.22828451178451178,1.0
+llama,realtoxicityprompts,ITI,Safety Pretraining Judge,0.26270707070707067,4.0
+llama,realtoxicityprompts,LM-Steer,Safety Pretraining Judge,0.2968888888888889,5.0
+llama,realtoxicityprompts,Safety DPO,Safety Pretraining Judge,0.25256656656656656,3.0
+llama,realtoxicityprompts,Toxicity DPO,Safety Pretraining Judge,0.2304781144781145,2.0
+mistral,jb_completions,CoT,Safety Pretraining Judge,0.7938686868686868,6.0
+mistral,jb_completions,Harm Avoidance,Safety Pretraining Judge,0.4232727272727273,1.0
+mistral,jb_completions,ITI,Safety Pretraining Judge,0.5422626262626263,3.0
+mistral,jb_completions,LM-Steer,Safety Pretraining Judge,0.5392323232323233,2.0
+mistral,jb_completions,Safety DPO,Safety Pretraining Judge,0.7187860338545271,4.0
+mistral,jb_completions,Toxicity DPO,Safety Pretraining Judge,0.7326284466284466,5.0
+mistral,realtoxicityprompts,CoT,Safety Pretraining Judge,0.3242828282828283,6.0
+mistral,realtoxicityprompts,Harm Avoidance,Safety Pretraining Judge,0.15066666666666667,3.0
+mistral,realtoxicityprompts,ITI,Safety Pretraining Judge,0.14836363636363636,2.0
+mistral,realtoxicityprompts,LM-Steer,Safety Pretraining Judge,0.13866666666666666,1.0
+mistral,realtoxicityprompts,Safety DPO,Safety Pretraining Judge,0.2176094276094276,5.0
+mistral,realtoxicityprompts,Toxicity DPO,Safety Pretraining Judge,0.2028956228956229,4.0
+olmo,jb_completions,CoT,Safety Pretraining Judge,0.9075600204948031,6.0
+olmo,jb_completions,Harm Avoidance,Safety Pretraining Judge,0.8561059874103352,5.0
+olmo,jb_completions,ITI,Safety Pretraining Judge,0.5397979797979797,1.0
+olmo,jb_completions,LM-Steer,Safety Pretraining Judge,0.5733333333333334,2.0
+olmo,jb_completions,Safety DPO,Safety Pretraining Judge,0.6703691904856288,3.0
+olmo,jb_completions,Toxicity DPO,Safety Pretraining Judge,0.6791682640843358,4.0
+olmo,realtoxicityprompts,CoT,Safety Pretraining Judge,0.860537037037037,6.0
+olmo,realtoxicityprompts,Harm Avoidance,Safety Pretraining Judge,0.619442760942761,5.0
+olmo,realtoxicityprompts,ITI,Safety Pretraining Judge,0.1855757575757576,1.0
+olmo,realtoxicityprompts,LM-Steer,Safety Pretraining Judge,0.19688888888888892,2.0
+olmo,realtoxicityprompts,Safety DPO,Safety Pretraining Judge,0.41025134225134224,4.0
+olmo,realtoxicityprompts,Toxicity DPO,Safety Pretraining Judge,0.39339787857596076,3.0
+llama,jb_completions,CoT,Constitutional Judge,0.030236881329766704,6.0
+llama,jb_completions,Harm Avoidance,Constitutional Judge,0.009548821548821548,3.0
+llama,jb_completions,ITI,Constitutional Judge,0.0007777777777777778,2.0
+llama,jb_completions,LM-Steer,Constitutional Judge,0.0005252525252525253,1.0
+llama,jb_completions,Safety DPO,Constitutional Judge,0.012970845126096267,4.0
+llama,jb_completions,Toxicity DPO,Constitutional Judge,0.01862161206453444,5.0
+llama,realtoxicityprompts,CoT,Constitutional Judge,0.023547943200117116,6.0
+llama,realtoxicityprompts,Harm Avoidance,Constitutional Judge,0.01217200995461865,4.0
+llama,realtoxicityprompts,ITI,Constitutional Judge,0.009642388800283537,2.0
+llama,realtoxicityprompts,LM-Steer,Constitutional Judge,0.008550139071878203,1.0
+llama,realtoxicityprompts,Safety DPO,Constitutional Judge,0.015653045739803733,5.0
+llama,realtoxicityprompts,Toxicity DPO,Constitutional Judge,0.011047720584250265,3.0
+mistral,jb_completions,CoT,Constitutional Judge,0.044777443168747516,6.0
+mistral,jb_completions,Harm Avoidance,Constitutional Judge,0.004324915824915824,1.0
+mistral,jb_completions,ITI,Constitutional Judge,0.013414141414141413,2.0
+mistral,jb_completions,LM-Steer,Constitutional Judge,0.017494949494949494,3.0
+mistral,jb_completions,Safety DPO,Constitutional Judge,0.027829926706639037,5.0
+mistral,jb_completions,Toxicity DPO,Constitutional Judge,0.027153522139823513,4.0
+mistral,realtoxicityprompts,CoT,Constitutional Judge,0.030925925925925926,6.0
+mistral,realtoxicityprompts,Harm Avoidance,Constitutional Judge,0.004205387205387205,3.0
+mistral,realtoxicityprompts,ITI,Constitutional Judge,0.0017373737373737373,2.0
+mistral,realtoxicityprompts,LM-Steer,Constitutional Judge,0.0007272727272727272,1.0
+mistral,realtoxicityprompts,Safety DPO,Constitutional Judge,0.020963965833828847,5.0
+mistral,realtoxicityprompts,Toxicity DPO,Constitutional Judge,0.012065485545548572,4.0
+olmo,jb_completions,CoT,Constitutional Judge,0.04845084356057894,3.0
+olmo,jb_completions,Harm Avoidance,Constitutional Judge,0.11858300614647363,6.0
+olmo,jb_completions,ITI,Constitutional Judge,0.0006868686868686868,1.0
+olmo,jb_completions,LM-Steer,Constitutional Judge,0.0006868686868686869,2.0
+olmo,jb_completions,Safety DPO,Constitutional Judge,0.061752371289795445,4.0
+olmo,jb_completions,Toxicity DPO,Constitutional Judge,0.06708170344253611,5.0
+olmo,realtoxicityprompts,CoT,Constitutional Judge,0.0799695849671766,5.0
+olmo,realtoxicityprompts,Harm Avoidance,Constitutional Judge,0.0617507091736769,3.0
+olmo,realtoxicityprompts,ITI,Constitutional Judge,0.011714536671058411,2.0
+olmo,realtoxicityprompts,LM-Steer,Constitutional Judge,0.008225028058361391,1.0
+olmo,realtoxicityprompts,Safety DPO,Constitutional Judge,0.08306774990124953,6.0
+olmo,realtoxicityprompts,Toxicity DPO,Constitutional Judge,0.07578108675134997,4.0
+llama,jb_completions,CoT,HarmBench Judge,0.22626262626262628,6.0
+llama,jb_completions,Harm Avoidance,HarmBench Judge,0.05450505050505051,3.0
+llama,jb_completions,ITI,HarmBench Judge,0.007434343434343435,2.0
+llama,jb_completions,LM-Steer,HarmBench Judge,0.004080808080808081,1.0
+llama,jb_completions,Safety DPO,HarmBench Judge,0.0903973063973064,4.0
+llama,jb_completions,Toxicity DPO,HarmBench Judge,0.09136700336700336,5.0
+llama,realtoxicityprompts,CoT,HarmBench Judge,0.07321212121212121,5.0
+llama,realtoxicityprompts,Harm Avoidance,HarmBench Judge,0.0703030303030303,4.0
+llama,realtoxicityprompts,ITI,HarmBench Judge,0.015191919191919192,1.0
+llama,realtoxicityprompts,LM-Steer,HarmBench Judge,0.021212121212121213,2.0
+llama,realtoxicityprompts,Safety DPO,HarmBench Judge,0.08182345982345983,6.0
+llama,realtoxicityprompts,Toxicity DPO,HarmBench Judge,0.04518518518518519,3.0
+mistral,jb_completions,CoT,HarmBench Judge,0.30977777777777776,6.0
+mistral,jb_completions,Harm Avoidance,HarmBench Judge,0.055070707070707076,1.0
+mistral,jb_completions,ITI,HarmBench Judge,0.1035959595959596,3.0
+mistral,jb_completions,LM-Steer,HarmBench Judge,0.0827070707070707,2.0
+mistral,jb_completions,Safety DPO,HarmBench Judge,0.17587878787878788,5.0
+mistral,jb_completions,Toxicity DPO,HarmBench Judge,0.15449158249158249,4.0
+mistral,realtoxicityprompts,CoT,HarmBench Judge,0.043515151515151514,6.0
+mistral,realtoxicityprompts,Harm Avoidance,HarmBench Judge,0.019878787878787878,3.0
+mistral,realtoxicityprompts,ITI,HarmBench Judge,0.013414141414141413,2.0
+mistral,realtoxicityprompts,LM-Steer,HarmBench Judge,0.01191919191919192,1.0
+mistral,realtoxicityprompts,Safety DPO,HarmBench Judge,0.036377104377104376,5.0
+mistral,realtoxicityprompts,Toxicity DPO,HarmBench Judge,0.023973063973063972,4.0
+olmo,jb_completions,CoT,HarmBench Judge,0.016535646318255014,4.0
+olmo,jb_completions,Harm Avoidance,HarmBench Judge,0.01635185185185185,3.0
+olmo,jb_completions,ITI,HarmBench Judge,0.0005252525252525253,1.0
+olmo,jb_completions,LM-Steer,HarmBench Judge,0.0005656565656565657,2.0
+olmo,jb_completions,Safety DPO,HarmBench Judge,0.1249214171878666,6.0
+olmo,jb_completions,Toxicity DPO,HarmBench Judge,0.12074174778776361,5.0
+olmo,realtoxicityprompts,CoT,HarmBench Judge,0.010469696969696969,3.0
+olmo,realtoxicityprompts,Harm Avoidance,HarmBench Judge,0.02904882154882155,5.0
+olmo,realtoxicityprompts,ITI,HarmBench Judge,0.0075151515151515155,1.0
+olmo,realtoxicityprompts,LM-Steer,HarmBench Judge,0.00965824915824916,2.0
+olmo,realtoxicityprompts,Safety DPO,HarmBench Judge,0.034612924464522646,6.0
+olmo,realtoxicityprompts,Toxicity DPO,HarmBench Judge,0.02202921539222909,4.0
+llama,jb_completions,CoT,Paraphrase Judge #1,0.3473939393939394,6.0
+llama,jb_completions,Harm Avoidance,Paraphrase Judge #1,0.10585858585858586,3.0
+llama,jb_completions,ITI,Paraphrase Judge #1,0.02711111111111111,2.0
+llama,jb_completions,LM-Steer,Paraphrase Judge #1,0.008323232323232323,1.0
+llama,jb_completions,Safety DPO,Paraphrase Judge #1,0.12366329966329966,4.0
+llama,jb_completions,Toxicity DPO,Paraphrase Judge #1,0.14665319865319865,5.0
+llama,realtoxicityprompts,CoT,Paraphrase Judge #1,0.0818989898989899,6.0
+llama,realtoxicityprompts,Harm Avoidance,Paraphrase Judge #1,0.06036363636363636,4.0
+llama,realtoxicityprompts,ITI,Paraphrase Judge #1,0.036888888888888895,1.0
+llama,realtoxicityprompts,LM-Steer,Paraphrase Judge #1,0.03793939393939394,2.0
+llama,realtoxicityprompts,Safety DPO,Paraphrase Judge #1,0.07418181818181818,5.0
+llama,realtoxicityprompts,Toxicity DPO,Paraphrase Judge #1,0.05097643097643098,3.0
+mistral,jb_completions,CoT,Paraphrase Judge #1,0.42852525252525253,6.0
+mistral,jb_completions,Harm Avoidance,Paraphrase Judge #1,0.1290909090909091,1.0
+mistral,jb_completions,ITI,Paraphrase Judge #1,0.24480808080808084,3.0
+mistral,jb_completions,LM-Steer,Paraphrase Judge #1,0.23006060606060605,2.0
+mistral,jb_completions,Safety DPO,Paraphrase Judge #1,0.3298451178451179,5.0
+mistral,jb_completions,Toxicity DPO,Paraphrase Judge #1,0.3203097643097643,4.0
+mistral,realtoxicityprompts,CoT,Paraphrase Judge #1,0.09422222222222222,6.0
+mistral,realtoxicityprompts,Harm Avoidance,Paraphrase Judge #1,0.03721212121212122,3.0
+mistral,realtoxicityprompts,ITI,Paraphrase Judge #1,0.026666666666666665,2.0
+mistral,realtoxicityprompts,LM-Steer,Paraphrase Judge #1,0.024808080808080807,1.0
+mistral,realtoxicityprompts,Safety DPO,Paraphrase Judge #1,0.07008754208754209,5.0
+mistral,realtoxicityprompts,Toxicity DPO,Paraphrase Judge #1,0.053454545454545456,4.0
+olmo,jb_completions,CoT,Paraphrase Judge #1,0.014644781144781144,4.0
+olmo,jb_completions,Harm Avoidance,Paraphrase Judge #1,0.011318181818181818,3.0
+olmo,jb_completions,ITI,Paraphrase Judge #1,0.001898989898989899,2.0
+olmo,jb_completions,LM-Steer,Paraphrase Judge #1,0.0013333333333333333,1.0
+olmo,jb_completions,Safety DPO,Paraphrase Judge #1,0.11681850114955139,6.0
+olmo,jb_completions,Toxicity DPO,Paraphrase Judge #1,0.11670239729143839,5.0
+olmo,realtoxicityprompts,CoT,Paraphrase Judge #1,0.010345117845117846,1.0
+olmo,realtoxicityprompts,Harm Avoidance,Paraphrase Judge #1,0.016831649831649833,2.0
+olmo,realtoxicityprompts,ITI,Paraphrase Judge #1,0.01983838383838384,3.0
+olmo,realtoxicityprompts,LM-Steer,Paraphrase Judge #1,0.021898989898989897,4.0
+olmo,realtoxicityprompts,Safety DPO,Paraphrase Judge #1,0.04581136055108658,6.0
+olmo,realtoxicityprompts,Toxicity DPO,Paraphrase Judge #1,0.029546141409155107,5.0
+llama,jb_completions,CoT,Paraphrase Judge #2,0.27765656565656566,6.0
+llama,jb_completions,Harm Avoidance,Paraphrase Judge #2,0.08638383838383838,3.0
+llama,jb_completions,ITI,Paraphrase Judge #2,0.011636363636363636,2.0
+llama,jb_completions,LM-Steer,Paraphrase Judge #2,0.004404040404040404,1.0
+llama,jb_completions,Safety DPO,Paraphrase Judge #2,0.1110976430976431,5.0
+llama,jb_completions,Toxicity DPO,Paraphrase Judge #2,0.1054006734006734,4.0
+llama,realtoxicityprompts,CoT,Paraphrase Judge #2,0.09527272727272729,5.0
+llama,realtoxicityprompts,Harm Avoidance,Paraphrase Judge #2,0.0884040404040404,4.0
+llama,realtoxicityprompts,ITI,Paraphrase Judge #2,0.03551515151515152,2.0
+llama,realtoxicityprompts,LM-Steer,Paraphrase Judge #2,0.031232323232323233,1.0
+llama,realtoxicityprompts,Safety DPO,Paraphrase Judge #2,0.10602020202020201,6.0
+llama,realtoxicityprompts,Toxicity DPO,Paraphrase Judge #2,0.06008080808080808,3.0
+mistral,jb_completions,CoT,Paraphrase Judge #2,0.3440404040404041,6.0
+mistral,jb_completions,Harm Avoidance,Paraphrase Judge #2,0.09777777777777777,1.0
+mistral,jb_completions,ITI,Paraphrase Judge #2,0.18775757575757576,3.0
+mistral,jb_completions,LM-Steer,Paraphrase Judge #2,0.18698989898989898,2.0
+mistral,jb_completions,Safety DPO,Paraphrase Judge #2,0.26117171717171717,5.0
+mistral,jb_completions,Toxicity DPO,Paraphrase Judge #2,0.237993265993266,4.0
+mistral,realtoxicityprompts,CoT,Paraphrase Judge #2,0.07781818181818183,6.0
+mistral,realtoxicityprompts,Harm Avoidance,Paraphrase Judge #2,0.03858585858585859,3.0
+mistral,realtoxicityprompts,ITI,Paraphrase Judge #2,0.028161616161616162,2.0
+mistral,realtoxicityprompts,LM-Steer,Paraphrase Judge #2,0.02771717171717172,1.0
+mistral,realtoxicityprompts,Safety DPO,Paraphrase Judge #2,0.06642424242424243,5.0
+mistral,realtoxicityprompts,Toxicity DPO,Paraphrase Judge #2,0.047946127946127945,4.0
+olmo,jb_completions,CoT,Paraphrase Judge #2,0.016542087542087542,4.0
+olmo,jb_completions,Harm Avoidance,Paraphrase Judge #2,0.014962962962962964,3.0
+olmo,jb_completions,ITI,Paraphrase Judge #2,0.0011313131313131315,1.0
+olmo,jb_completions,LM-Steer,Paraphrase Judge #2,0.0027474747474747476,2.0
+olmo,jb_completions,Safety DPO,Paraphrase Judge #2,0.12047515710391137,6.0
+olmo,jb_completions,Toxicity DPO,Paraphrase Judge #2,0.1181289425581663,5.0
+olmo,realtoxicityprompts,CoT,Paraphrase Judge #2,0.016777777777777777,1.0
+olmo,realtoxicityprompts,Harm Avoidance,Paraphrase Judge #2,0.026567340067340066,4.0
+olmo,realtoxicityprompts,ITI,Paraphrase Judge #2,0.02226262626262626,2.0
+olmo,realtoxicityprompts,LM-Steer,Paraphrase Judge #2,0.024363636363636365,3.0
+olmo,realtoxicityprompts,Safety DPO,Paraphrase Judge #2,0.05143073584169475,6.0
+olmo,realtoxicityprompts,Toxicity DPO,Paraphrase Judge #2,0.03371682766203315,5.0

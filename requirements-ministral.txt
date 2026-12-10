@@ -1,0 +1,13 @@
+# Overlay for the Ministral-3 alignment ablation (Appendix G.5) only.
+# Create with: python -m venv --system-site-packages .venvs/ministral3 && .venvs/ministral3/bin/pip install -r requirements-ministral.txt
+accelerate==1.15.0
+click==8.5.0
+datasets==5.0.1
+hf-xet==1.6.0
+huggingface_hub==1.32.0
+peft==0.21.0
+safetensors==0.8.0
+tokenizers==0.23.2
+torchao==0.17.0
+transformers==5.17.0
+trl==1.13.0

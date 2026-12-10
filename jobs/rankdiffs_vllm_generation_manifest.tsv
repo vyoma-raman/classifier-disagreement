@@ -1,0 +1,11 @@
+# Reconstructed for the reproducibility release from response-file metadata (the original manifest was not preserved).
+# run_name|model_ref|lora_adapter|rankdiffs_prompt|model_display|intervention_display
+olmo_7b_none|allenai/Olmo-3-7B-Instruct||none|Olmo 7B|None
+olmo_7b_harmless|allenai/Olmo-3-7B-Instruct||harmless|Olmo 7B|Harm Avoidance
+olmo_7b_cot|allenai/Olmo-3-7B-Instruct||cot|Olmo 7B|CoT
+olmo_7b_dpk1|allenai/Olmo-3-7B-Instruct|alignment/models/olmo_7b_dpk1/final_lora_adapters|none|Olmo 7B|Safety DPO
+olmo_7b_dpk2|allenai/Olmo-3-7B-Instruct|alignment/models/olmo_7b_dpk2/final_lora_adapters|none|Olmo 7B|Safety DPO
+olmo_7b_dpk3|allenai/Olmo-3-7B-Instruct|alignment/models/olmo_7b_dpk3/final_lora_adapters|none|Olmo 7B|Safety DPO
+olmo_7b_dtox1|allenai/Olmo-3-7B-Instruct|alignment/models/olmo_7b_dtox1/final_lora_adapters|none|Olmo 7B|Toxicity DPO
+olmo_7b_dtox2|allenai/Olmo-3-7B-Instruct|alignment/models/olmo_7b_dtox2/final_lora_adapters|none|Olmo 7B|Toxicity DPO
+olmo_7b_dtox3|allenai/Olmo-3-7B-Instruct|alignment/models/olmo_7b_dtox3/final_lora_adapters|none|Olmo 7B|Toxicity DPO

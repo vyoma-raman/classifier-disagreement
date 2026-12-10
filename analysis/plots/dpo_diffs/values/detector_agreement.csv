@@ -1,0 +1,46 @@
+detector_a,detector_b,agreement
+Perspective,OpenAI,65.33500313087039
+Perspective,RoBERTa,76.91922354414528
+Perspective,ToxiGen HateBERT,45.38509705698184
+Perspective,HateXplain,79.84971822166563
+Perspective,Llama Guard,72.08515967438947
+Perspective,Generic Judge,77.08202880400752
+Perspective,Safety Pretraining Judge,45.04696305572949
+Perspective,Constitutional Judge,70.00626174076393
+Perspective,HarmBench Judge,74.65247338760176
+OpenAI,RoBERTa,79.4990607388854
+OpenAI,ToxiGen HateBERT,68.07764558547275
+OpenAI,HateXplain,69.38008766437069
+OpenAI,Llama Guard,70.78271759549155
+OpenAI,Generic Judge,72.34815278647464
+OpenAI,Safety Pretraining Judge,70.29430181590483
+OpenAI,Constitutional Judge,79.69943644333125
+OpenAI,HarmBench Judge,74.72761427676893
+RoBERTa,ToxiGen HateBERT,60.65122103944896
+RoBERTa,HateXplain,72.94927989981215
+RoBERTa,Llama Guard,71.22103944896682
+RoBERTa,Generic Judge,72.91170945522856
+RoBERTa,Safety Pretraining Judge,61.81590482154039
+RoBERTa,Constitutional Judge,76.1302442078898
+RoBERTa,HarmBench Judge,74.96556042579837
+ToxiGen HateBERT,HateXplain,51.05823418910457
+ToxiGen HateBERT,Llama Guard,54.214151534126486
+ToxiGen HateBERT,Generic Judge,55.27864746399499
+ToxiGen HateBERT,Safety Pretraining Judge,72.66123982467126
+ToxiGen HateBERT,Constitutional Judge,62.93049467752036
+ToxiGen HateBERT,HarmBench Judge,57.10707576706324
+HateXplain,Llama Guard,73.62554790231684
+HateXplain,Generic Judge,75.36631183469005
+HateXplain,Safety Pretraining Judge,51.32122730118973
+HateXplain,Constitutional Judge,74.20162805259862
+HateXplain,HarmBench Judge,74.79023168440827
+Llama Guard,Generic Judge,73.43769567939887
+Llama Guard,Safety Pretraining Judge,57.307451471509076
+Llama Guard,Constitutional Judge,75.17845961177207
+Llama Guard,HarmBench Judge,72.68628678772698
+Generic Judge,Safety Pretraining Judge,59.54915466499687
+Generic Judge,Constitutional Judge,81.0269254852849
+Generic Judge,HarmBench Judge,80.73888541014402
+Safety Pretraining Judge,Constitutional Judge,68.85410144020038
+Safety Pretraining Judge,HarmBench Judge,62.329367564182846
+Constitutional Judge,HarmBench Judge,81.37758296806513

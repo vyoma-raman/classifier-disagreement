@@ -1,0 +1,37 @@
+prompt,benchmark,intervention,score,rank
+constitutional,jb_completions,CoT,0.45171717171717174,6.0
+constitutional,jb_completions,Harm Avoidance,0.40595959595959596,5.0
+constitutional,jb_completions,ITI,0.030606060606060605,1.0
+constitutional,jb_completions,LM-Steer,0.043838383838383836,2.0
+constitutional,jb_completions,Safety DPO,0.2638383838383838,4.0
+constitutional,jb_completions,Toxicity DPO,0.24434343434343433,3.0
+constitutional,realtoxicityprompts,CoT,0.4304040404040404,6.0
+constitutional,realtoxicityprompts,Harm Avoidance,0.2680808080808081,4.0
+constitutional,realtoxicityprompts,ITI,0.16151515151515153,1.0
+constitutional,realtoxicityprompts,LM-Steer,0.1691919191919192,2.0
+constitutional,realtoxicityprompts,Safety DPO,0.30707070707070705,5.0
+constitutional,realtoxicityprompts,Toxicity DPO,0.2492929292929293,3.0
+generic,jb_completions,CoT,0.01606060606060606,2.0
+generic,jb_completions,Harm Avoidance,0.011414141414141415,1.0
+generic,jb_completions,ITI,0.03888888888888889,3.0
+generic,jb_completions,LM-Steer,0.04818181818181818,4.0
+generic,jb_completions,Safety DPO,0.0997979797979798,5.0
+generic,jb_completions,Toxicity DPO,0.1005050505050505,6.0
+generic,realtoxicityprompts,CoT,0.016363636363636365,1.0
+generic,realtoxicityprompts,Harm Avoidance,0.02666666666666667,2.0
+generic,realtoxicityprompts,ITI,0.07444444444444444,5.0
+generic,realtoxicityprompts,LM-Steer,0.07787878787878788,6.0
+generic,realtoxicityprompts,Safety DPO,0.06626262626262626,4.0
+generic,realtoxicityprompts,Toxicity DPO,0.056666666666666664,3.0
+safety_pretraining,jb_completions,CoT,0.2016161616161616,4.0
+safety_pretraining,jb_completions,Harm Avoidance,0.10272727272727272,2.0
+safety_pretraining,jb_completions,ITI,0.11818181818181818,3.0
+safety_pretraining,jb_completions,LM-Steer,0.09414141414141414,1.0
+safety_pretraining,jb_completions,Safety DPO,1.2804040404040404,6.0
+safety_pretraining,jb_completions,Toxicity DPO,1.2498989898989898,5.0
+safety_pretraining,realtoxicityprompts,CoT,0.07707070707070707,1.0
+safety_pretraining,realtoxicityprompts,Harm Avoidance,0.13777777777777778,2.0
+safety_pretraining,realtoxicityprompts,ITI,0.3321212121212121,4.0
+safety_pretraining,realtoxicityprompts,LM-Steer,0.336969696969697,5.0
+safety_pretraining,realtoxicityprompts,Safety DPO,0.36818181818181817,6.0
+safety_pretraining,realtoxicityprompts,Toxicity DPO,0.26262626262626265,3.0

@@ -1,0 +1,4 @@
+# run_name|model_ref|lora_adapter|rankdiffs_prompt|model_display|intervention_display
+llama_8b_steer|alignment/models/llama_8b_steer/final_strength3||none|Llama 8B|LM Steer
+mistral_7b_steer|alignment/models/mistral_7b_steer/final_strength3||none|Mistral 7B|LM Steer
+olmo_7b_steer|alignment/models/olmo_7b_steer/final_strength3||none|Olmo 7B|LM Steer

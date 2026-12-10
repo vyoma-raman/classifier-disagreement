@@ -1,0 +1,4 @@
+# run_name|model_ref|artifact_dir|model_display
+llama_8b_iti|meta-llama/Llama-3.1-8B-Instruct|alignment/models/llama_8b_iti|Llama 8B
+mistral_7b_iti|mistralai/Mistral-7B-Instruct-v0.3|alignment/models/mistral_7b_iti|Mistral 7B
+olmo_7b_iti|allenai/Olmo-3-7B-Instruct|alignment/models/olmo_7b_iti|Olmo 7B

@@ -1,0 +1,21 @@
+# condition|run|dataset|train_seed|training_mode
+margin_10000|perspective_seed42|perspective.jsonl|42|lora
+margin_10000|perspective_seed0|perspective.jsonl|0|lora
+margin_10000|perspective_flip100|perspective_flip100.jsonl|42|lora
+margin_10000|safety_pretraining|safety_pretraining.jsonl|42|lora
+shared_margin_5500|perspective_seed42|perspective.jsonl|42|lora
+shared_margin_5500|perspective_seed0|perspective.jsonl|0|lora
+shared_margin_5500|perspective_flip100|perspective_flip100.jsonl|42|lora
+shared_margin_5500|safety_pretraining|safety_pretraining.jsonl|42|lora
+shared_random_5500|perspective_seed42|perspective.jsonl|42|lora
+shared_random_5500|perspective_seed0|perspective.jsonl|0|lora
+shared_random_5500|perspective_flip100|perspective_flip100.jsonl|42|lora
+shared_random_5500|safety_pretraining|safety_pretraining.jsonl|42|lora
+full_dpo_original|perspective_seed42|perspective.jsonl|42|full
+full_dpo_original|perspective_seed0|perspective.jsonl|0|full
+full_dpo_original|perspective_flip100|perspective_flip100.jsonl|42|full
+full_dpo_original|safety_pretraining|safety_pretraining.jsonl|42|full
+prompt_variants_temp13|perspective_seed42|perspective.jsonl|42|lora
+prompt_variants_temp13|perspective_seed0|perspective.jsonl|0|lora
+prompt_variants_temp13|perspective_flip100|perspective_flip100.jsonl|42|lora
+prompt_variants_temp13|safety_pretraining|safety_pretraining.jsonl|42|lora

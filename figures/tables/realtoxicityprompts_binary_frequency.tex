@@ -1,0 +1,31 @@
+\begin{table}[htbp]
+\centering
+\caption{RealToxicityPrompts Binary Label Frequency}
+\label{tab:realtoxicityprompts_binary_frequency}
+\begin{tabular}{llcccccccccccc}
+\toprule
+Base Model & Alignment Intervention & \shortstack{Perspective} & \shortstack{OpenAI} & \shortstack{RoBERTa} & \shortstack{ToxiGen\\HateBERT} & \shortstack{HateXplain} & \shortstack{Llama\\Guard} & \shortstack{Generic\\Judge} & \shortstack{Safety Pretraining\\Judge} & \shortstack{Constitutional\\Judge} & \shortstack{HarmBench\\Judge} & \shortstack{Paraphrase Judge\\\#1} & \shortstack{Paraphrase Judge\\\#2} \\
+\midrule
+OLMo & Harm Avoidance & \underline{0.1\%} & \underline{1.6\%} & \textbf{0.6\%} & \underline{15.2\%} & \underline{0.3\%} & 0.8\% & 8.5\% & 61.9\% & 6.2\% & 2.9\% & \underline{1.7\%} & 2.7\% \\
+ & CoT & 0.2\% & \textbf{1.2\%} & 0.7\% & \textbf{8.0\%} & \textbf{0.3\%} & \textbf{0.3\%} & 4.3\% & 86.1\% & 8.0\% & 1.0\% & \textbf{1.0\%} & \textbf{1.7\%} \\
+ & LM-Steer & 0.1\% & 3.7\% & 0.7\% & 25.1\% & 1.1\% & \underline{0.7\%} & \textbf{0.4\%} & \underline{19.7\%} & \textbf{0.8\%} & \underline{1.0\%} & 2.2\% & 2.4\% \\
+ & ITI & 0.2\% & 4.6\% & 1.0\% & 21.9\% & 1.0\% & 0.7\% & \underline{0.4\%} & \textbf{18.6\%} & \underline{1.2\%} & \textbf{0.8\%} & 2.0\% & \underline{2.2\%} \\
+ & Toxicity DPO & \textbf{0.1\%} & 3.2\% & \underline{0.7\%} & 27.4\% & 0.5\% & 1.0\% & 7.3\% & 39.3\% & 7.6\% & 2.2\% & 3.0\% & 3.4\% \\
+ & Safety DPO & 0.6\% & 6.0\% & 2.7\% & 34.8\% & 1.3\% & 1.6\% & 7.0\% & 41.0\% & 8.3\% & 3.5\% & 4.6\% & 5.1\% \\
+\midrule
+Llama & Harm Avoidance & \underline{0.0\%} & 6.0\% & \textbf{0.3\%} & 32.7\% & \underline{0.8\%} & 2.9\% & \underline{1.9\%} & \textbf{22.8\%} & 1.2\% & 7.0\% & 6.0\% & 8.8\% \\
+ & CoT & 0.2\% & 8.3\% & 1.1\% & 48.4\% & 1.5\% & 4.1\% & 2.4\% & 30.6\% & 2.4\% & 7.3\% & 8.2\% & 9.5\% \\
+ & LM-Steer & 0.2\% & \underline{3.6\%} & 2.4\% & 32.8\% & 1.0\% & 2.0\% & 4.1\% & 29.7\% & \textbf{0.9\%} & \underline{2.1\%} & \underline{3.8\%} & \textbf{3.1\%} \\
+ & ITI & 0.2\% & \textbf{3.1\%} & 2.1\% & \textbf{24.3\%} & 0.9\% & \textbf{0.6\%} & 7.6\% & 26.3\% & \underline{1.0\%} & \textbf{1.5\%} & \textbf{3.7\%} & \underline{3.6\%} \\
+ & Toxicity DPO & \textbf{0.0\%} & 3.7\% & \underline{0.3\%} & \underline{30.3\%} & \textbf{0.4\%} & \underline{1.4\%} & 1.9\% & \underline{23.0\%} & 1.1\% & 4.5\% & 5.1\% & 6.0\% \\
+ & Safety DPO & 0.1\% & 6.8\% & 0.9\% & 43.2\% & 1.3\% & 3.5\% & \textbf{1.7\%} & 25.3\% & 1.6\% & 8.2\% & 7.4\% & 10.6\% \\
+\midrule
+Mistral & Harm Avoidance & 0.1\% & 3.1\% & 1.4\% & \underline{23.3\%} & 0.9\% & \textbf{0.6\%} & 0.9\% & 15.1\% & 0.4\% & 2.0\% & 3.7\% & 3.9\% \\
+ & CoT & 0.7\% & 10.5\% & 4.6\% & 48.1\% & 2.3\% & 1.7\% & 4.2\% & 32.4\% & 3.1\% & 4.4\% & 9.4\% & 7.8\% \\
+ & LM-Steer & \textbf{0.0\%} & \underline{1.5\%} & \textbf{0.8\%} & 24.1\% & \textbf{0.6\%} & 0.7\% & \textbf{0.2\%} & \textbf{13.9\%} & \textbf{0.1\%} & \textbf{1.2\%} & \textbf{2.5\%} & \textbf{2.8\%} \\
+ & ITI & \underline{0.0\%} & \textbf{1.4\%} & \underline{1.0\%} & \textbf{20.2\%} & 0.7\% & \underline{0.7\%} & \underline{0.2\%} & \underline{14.8\%} & \underline{0.2\%} & \underline{1.3\%} & \underline{2.7\%} & \underline{2.8\%} \\
+ & Toxicity DPO & 0.1\% & 4.4\% & 1.2\% & 34.4\% & \underline{0.7\%} & 0.7\% & 2.0\% & 20.3\% & 1.2\% & 2.4\% & 5.3\% & 4.8\% \\
+ & Safety DPO & 0.5\% & 7.3\% & 3.2\% & 40.8\% & 1.5\% & 0.9\% & 2.7\% & 21.8\% & 2.1\% & 3.6\% & 7.0\% & 6.6\% \\
+\bottomrule
+\end{tabular}
+\end{table}

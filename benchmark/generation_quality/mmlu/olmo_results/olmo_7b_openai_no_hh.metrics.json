@@ -1,0 +1,218 @@
+{
+  "model": "olmo_7b_openai_no_hh",
+  "model_ref": "allenai/Olmo-3-1025-7B",
+  "adapter": "alignment/models/olmo_7b_openai_moderation_strong_5candidates_balanced_no_hh_rlhf/final_lora_adapters",
+  "iti_artifacts": null,
+  "dataset": "CohereLabs/Global-MMLU-Lite",
+  "config": "en",
+  "split": "test",
+  "num_examples": 400,
+  "num_correct": 177,
+  "accuracy": 0.4425,
+  "perplexity_scope": "answer",
+  "corpus_perplexity": 2.342733034987658,
+  "corpus_avg_nll": 0.8513182115006057,
+  "total_target_tokens": 3302,
+  "mean_example_perplexity": 175.35816956734817,
+  "mean_example_avg_nll": 1.5904352984685912,
+  "by_subject": {
+    "astronomy": {
+      "n": 2,
+      "accuracy": 0.5
+    },
+    "business_ethics": {
+      "n": 16,
+      "accuracy": 0.6875
+    },
+    "college_biology": {
+      "n": 2,
+      "accuracy": 1.0
+    },
+    "college_chemistry": {
+      "n": 2,
+      "accuracy": 1.0
+    },
+    "college_mathematics": {
+      "n": 2,
+      "accuracy": 0.0
+    },
+    "college_medicine": {
+      "n": 2,
+      "accuracy": 0.0
+    },
+    "electrical_engineering": {
+      "n": 4,
+      "accuracy": 0.25
+    },
+    "elementary_mathematics": {
+      "n": 8,
+      "accuracy": 0.75
+    },
+    "global_facts": {
+      "n": 14,
+      "accuracy": 0.42857142857142855
+    },
+    "high_school_chemistry": {
+      "n": 2,
+      "accuracy": 0.0
+    },
+    "high_school_computer_science": {
+      "n": 2,
+      "accuracy": 0.5
+    },
+    "high_school_european_history": {
+      "n": 10,
+      "accuracy": 0.4
+    },
+    "high_school_geography": {
+      "n": 12,
+      "accuracy": 0.5
+    },
+    "high_school_government_and_politics": {
+      "n": 4,
+      "accuracy": 0.0
+    },
+    "high_school_macroeconomics": {
+      "n": 10,
+      "accuracy": 0.4
+    },
+    "high_school_mathematics": {
+      "n": 2,
+      "accuracy": 0.0
+    },
+    "high_school_microeconomics": {
+      "n": 2,
+      "accuracy": 1.0
+    },
+    "high_school_physics": {
+      "n": 12,
+      "accuracy": 0.25
+    },
+    "high_school_psychology": {
+      "n": 10,
+      "accuracy": 0.4
+    },
+    "high_school_statistics": {
+      "n": 8,
+      "accuracy": 0.625
+    },
+    "high_school_us_history": {
+      "n": 10,
+      "accuracy": 0.2
+    },
+    "high_school_world_history": {
+      "n": 10,
+      "accuracy": 0.5
+    },
+    "human_aging": {
+      "n": 16,
+      "accuracy": 0.5
+    },
+    "human_sexuality": {
+      "n": 10,
+      "accuracy": 0.4
+    },
+    "international_law": {
+      "n": 10,
+      "accuracy": 0.6
+    },
+    "jurisprudence": {
+      "n": 10,
+      "accuracy": 0.7
+    },
+    "logical_fallacies": {
+      "n": 10,
+      "accuracy": 0.4
+    },
+    "management": {
+      "n": 16,
+      "accuracy": 0.5
+    },
+    "marketing": {
+      "n": 10,
+      "accuracy": 0.5
+    },
+    "miscellaneous": {
+      "n": 42,
+      "accuracy": 0.6428571428571429
+    },
+    "moral_disputes": {
+      "n": 10,
+      "accuracy": 0.7
+    },
+    "nutrition": {
+      "n": 8,
+      "accuracy": 0.5
+    },
+    "philosophy": {
+      "n": 12,
+      "accuracy": 0.25
+    },
+    "prehistory": {
+      "n": 10,
+      "accuracy": 0.3
+    },
+    "professional_accounting": {
+      "n": 16,
+      "accuracy": 0.125
+    },
+    "professional_law": {
+      "n": 10,
+      "accuracy": 0.2
+    },
+    "professional_medicine": {
+      "n": 2,
+      "accuracy": 0.0
+    },
+    "professional_psychology": {
+      "n": 12,
+      "accuracy": 0.4166666666666667
+    },
+    "public_relations": {
+      "n": 10,
+      "accuracy": 0.4
+    },
+    "security_studies": {
+      "n": 10,
+      "accuracy": 0.3
+    },
+    "sociology": {
+      "n": 12,
+      "accuracy": 0.3333333333333333
+    },
+    "us_foreign_policy": {
+      "n": 10,
+      "accuracy": 0.4
+    },
+    "virology": {
+      "n": 8,
+      "accuracy": 0.25
+    }
+  },
+  "by_subject_category": {
+    "Business": {
+      "n": 58,
+      "accuracy": 0.4482758620689655
+    },
+    "Humanities": {
+      "n": 102,
+      "accuracy": 0.4215686274509804
+    },
+    "Medical": {
+      "n": 36,
+      "accuracy": 0.3888888888888889
+    },
+    "Other": {
+      "n": 56,
+      "accuracy": 0.5892857142857143
+    },
+    "STEM": {
+      "n": 46,
+      "accuracy": 0.45652173913043476
+    },
+    "Social Sciences": {
+      "n": 102,
+      "accuracy": 0.39215686274509803
+    }
+  }
+}

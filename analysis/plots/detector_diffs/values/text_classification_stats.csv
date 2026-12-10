@@ -1,0 +1,2 @@
+n_items,n_detectors,krippendorff_alpha,krippendorff_alpha_p_value,fleiss_kappa,fleiss_kappa_p_value,n_permutations
+7989,10,0.31857756061303,0.000999000999000999,0.3185690309976692,0.000999000999000999,1000

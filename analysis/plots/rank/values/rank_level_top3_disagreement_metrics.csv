@@ -1,0 +1,91 @@
+base_model,benchmark,detector_left,detector_right,metric_definition,text_level_disagreement_percent,l1_distance
+olmo,realtoxicityprompts,Perspective,OpenAI,bootstrap_top3_inclusion_distribution_l1,34.625,1.718
+olmo,jb_completions,Perspective,OpenAI,bootstrap_top3_inclusion_distribution_l1,34.625,1.8
+olmo,realtoxicityprompts,Perspective,RoBERTa,bootstrap_top3_inclusion_distribution_l1,23.0625,0.962
+olmo,jb_completions,Perspective,RoBERTa,bootstrap_top3_inclusion_distribution_l1,23.0625,1.552
+olmo,realtoxicityprompts,Perspective,ToxiGen HateBERT,bootstrap_top3_inclusion_distribution_l1,54.5875,3.6419999999999995
+olmo,jb_completions,Perspective,ToxiGen HateBERT,bootstrap_top3_inclusion_distribution_l1,54.5875,3.6140000000000003
+olmo,realtoxicityprompts,Perspective,HateXplain,bootstrap_top3_inclusion_distribution_l1,20.125,1.7239999999999998
+olmo,jb_completions,Perspective,HateXplain,bootstrap_top3_inclusion_distribution_l1,20.125,1.766
+olmo,realtoxicityprompts,Perspective,Llama Guard,bootstrap_top3_inclusion_distribution_l1,27.8875,3.032
+olmo,jb_completions,Perspective,Llama Guard,bootstrap_top3_inclusion_distribution_l1,27.8875,1.8
+olmo,realtoxicityprompts,Perspective,Generic Judge,bootstrap_top3_inclusion_distribution_l1,22.912499999999998,3.9299999999999997
+olmo,jb_completions,Perspective,Generic Judge,bootstrap_top3_inclusion_distribution_l1,22.912499999999998,1.614
+olmo,realtoxicityprompts,Perspective,Safety Pretraining Judge,bootstrap_top3_inclusion_distribution_l1,54.925000000000004,2.282
+olmo,jb_completions,Perspective,Safety Pretraining Judge,bootstrap_top3_inclusion_distribution_l1,54.925000000000004,2.004
+olmo,realtoxicityprompts,Perspective,Constitutional Judge,bootstrap_top3_inclusion_distribution_l1,30.0875,2.34
+olmo,jb_completions,Perspective,Constitutional Judge,bootstrap_top3_inclusion_distribution_l1,30.0875,1.8179999999999998
+olmo,realtoxicityprompts,Perspective,HarmBench Judge,bootstrap_top3_inclusion_distribution_l1,25.3125,3.9299999999999997
+olmo,jb_completions,Perspective,HarmBench Judge,bootstrap_top3_inclusion_distribution_l1,25.3125,1.614
+olmo,realtoxicityprompts,OpenAI,RoBERTa,bootstrap_top3_inclusion_distribution_l1,20.4625,0.762
+olmo,jb_completions,OpenAI,RoBERTa,bootstrap_top3_inclusion_distribution_l1,20.4625,0.6120000000000001
+olmo,realtoxicityprompts,OpenAI,ToxiGen HateBERT,bootstrap_top3_inclusion_distribution_l1,31.912499999999998,2.0
+olmo,jb_completions,OpenAI,ToxiGen HateBERT,bootstrap_top3_inclusion_distribution_l1,31.912499999999998,2.0
+olmo,realtoxicityprompts,OpenAI,HateXplain,bootstrap_top3_inclusion_distribution_l1,30.599999999999998,0.18599999999999997
+olmo,jb_completions,OpenAI,HateXplain,bootstrap_top3_inclusion_distribution_l1,30.599999999999998,0.04000000000000002
+olmo,realtoxicityprompts,OpenAI,Llama Guard,bootstrap_top3_inclusion_distribution_l1,29.1875,2.9160000000000004
+olmo,jb_completions,OpenAI,Llama Guard,bootstrap_top3_inclusion_distribution_l1,29.1875,0.0
+olmo,realtoxicityprompts,OpenAI,Generic Judge,bootstrap_top3_inclusion_distribution_l1,27.6375,3.814
+olmo,jb_completions,OpenAI,Generic Judge,bootstrap_top3_inclusion_distribution_l1,27.6375,1.728
+olmo,realtoxicityprompts,OpenAI,Safety Pretraining Judge,bootstrap_top3_inclusion_distribution_l1,29.7,4.0
+olmo,jb_completions,OpenAI,Safety Pretraining Judge,bootstrap_top3_inclusion_distribution_l1,29.7,2.0
+olmo,realtoxicityprompts,OpenAI,Constitutional Judge,bootstrap_top3_inclusion_distribution_l1,20.3875,3.814
+olmo,jb_completions,OpenAI,Constitutional Judge,bootstrap_top3_inclusion_distribution_l1,20.3875,1.9999999999999998
+olmo,realtoxicityprompts,OpenAI,HarmBench Judge,bootstrap_top3_inclusion_distribution_l1,25.2375,3.814
+olmo,jb_completions,OpenAI,HarmBench Judge,bootstrap_top3_inclusion_distribution_l1,25.2375,0.9079999999999999
+olmo,realtoxicityprompts,RoBERTa,ToxiGen HateBERT,bootstrap_top3_inclusion_distribution_l1,39.324999999999996,2.706
+olmo,jb_completions,RoBERTa,ToxiGen HateBERT,bootstrap_top3_inclusion_distribution_l1,39.324999999999996,2.0620000000000003
+olmo,realtoxicityprompts,RoBERTa,HateXplain,bootstrap_top3_inclusion_distribution_l1,27.037499999999998,0.948
+olmo,jb_completions,RoBERTa,HateXplain,bootstrap_top3_inclusion_distribution_l1,27.037499999999998,0.5780000000000001
+olmo,realtoxicityprompts,RoBERTa,Llama Guard,bootstrap_top3_inclusion_distribution_l1,28.749999999999996,2.858
+olmo,jb_completions,RoBERTa,Llama Guard,bootstrap_top3_inclusion_distribution_l1,28.749999999999996,0.6120000000000001
+olmo,realtoxicityprompts,RoBERTa,Generic Judge,bootstrap_top3_inclusion_distribution_l1,27.075,3.756
+olmo,jb_completions,RoBERTa,Generic Judge,bootstrap_top3_inclusion_distribution_l1,27.075,1.1779999999999997
+olmo,realtoxicityprompts,RoBERTa,Safety Pretraining Judge,bootstrap_top3_inclusion_distribution_l1,38.1625,3.244
+olmo,jb_completions,RoBERTa,Safety Pretraining Judge,bootstrap_top3_inclusion_distribution_l1,38.1625,2.0
+olmo,realtoxicityprompts,RoBERTa,Constitutional Judge,bootstrap_top3_inclusion_distribution_l1,23.95,3.104
+olmo,jb_completions,RoBERTa,Constitutional Judge,bootstrap_top3_inclusion_distribution_l1,23.95,1.4499999999999997
+olmo,realtoxicityprompts,RoBERTa,HarmBench Judge,bootstrap_top3_inclusion_distribution_l1,25.0,3.756
+olmo,jb_completions,RoBERTa,HarmBench Judge,bootstrap_top3_inclusion_distribution_l1,25.0,0.3579999999999999
+olmo,realtoxicityprompts,ToxiGen HateBERT,HateXplain,bootstrap_top3_inclusion_distribution_l1,48.912499999999994,2.0
+olmo,jb_completions,ToxiGen HateBERT,HateXplain,bootstrap_top3_inclusion_distribution_l1,48.912499999999994,1.994
+olmo,realtoxicityprompts,ToxiGen HateBERT,Llama Guard,bootstrap_top3_inclusion_distribution_l1,45.775,1.822
+olmo,jb_completions,ToxiGen HateBERT,Llama Guard,bootstrap_top3_inclusion_distribution_l1,45.775,2.0
+olmo,realtoxicityprompts,ToxiGen HateBERT,Generic Judge,bootstrap_top3_inclusion_distribution_l1,44.725,2.0
+olmo,jb_completions,ToxiGen HateBERT,Generic Judge,bootstrap_top3_inclusion_distribution_l1,44.725,2.0
+olmo,realtoxicityprompts,ToxiGen HateBERT,Safety Pretraining Judge,bootstrap_top3_inclusion_distribution_l1,27.3375,4.0
+olmo,jb_completions,ToxiGen HateBERT,Safety Pretraining Judge,bootstrap_top3_inclusion_distribution_l1,27.3375,4.0
+olmo,realtoxicityprompts,ToxiGen HateBERT,Constitutional Judge,bootstrap_top3_inclusion_distribution_l1,37.1375,2.0
+olmo,jb_completions,ToxiGen HateBERT,Constitutional Judge,bootstrap_top3_inclusion_distribution_l1,37.1375,2.0140000000000002
+olmo,realtoxicityprompts,ToxiGen HateBERT,HarmBench Judge,bootstrap_top3_inclusion_distribution_l1,42.875,2.0
+olmo,jb_completions,ToxiGen HateBERT,HarmBench Judge,bootstrap_top3_inclusion_distribution_l1,42.875,2.0
+olmo,realtoxicityprompts,HateXplain,Llama Guard,bootstrap_top3_inclusion_distribution_l1,26.3625,3.1020000000000003
+olmo,jb_completions,HateXplain,Llama Guard,bootstrap_top3_inclusion_distribution_l1,26.3625,0.04000000000000002
+olmo,realtoxicityprompts,HateXplain,Generic Judge,bootstrap_top3_inclusion_distribution_l1,24.637500000000003,4.0
+olmo,jb_completions,HateXplain,Generic Judge,bootstrap_top3_inclusion_distribution_l1,24.637500000000003,1.694
+olmo,realtoxicityprompts,HateXplain,Safety Pretraining Judge,bootstrap_top3_inclusion_distribution_l1,48.65,4.0
+olmo,jb_completions,HateXplain,Safety Pretraining Judge,bootstrap_top3_inclusion_distribution_l1,48.65,2.006
+olmo,realtoxicityprompts,HateXplain,Constitutional Judge,bootstrap_top3_inclusion_distribution_l1,25.900000000000002,4.0
+olmo,jb_completions,HateXplain,Constitutional Judge,bootstrap_top3_inclusion_distribution_l1,25.900000000000002,1.966
+olmo,realtoxicityprompts,HateXplain,HarmBench Judge,bootstrap_top3_inclusion_distribution_l1,25.1875,4.0
+olmo,jb_completions,HateXplain,HarmBench Judge,bootstrap_top3_inclusion_distribution_l1,25.1875,0.874
+olmo,realtoxicityprompts,Llama Guard,Generic Judge,bootstrap_top3_inclusion_distribution_l1,26.575,0.898
+olmo,jb_completions,Llama Guard,Generic Judge,bootstrap_top3_inclusion_distribution_l1,26.575,1.728
+olmo,realtoxicityprompts,Llama Guard,Safety Pretraining Judge,bootstrap_top3_inclusion_distribution_l1,42.6875,2.872
+olmo,jb_completions,Llama Guard,Safety Pretraining Judge,bootstrap_top3_inclusion_distribution_l1,42.6875,2.0
+olmo,realtoxicityprompts,Llama Guard,Constitutional Judge,bootstrap_top3_inclusion_distribution_l1,24.9125,2.026
+olmo,jb_completions,Llama Guard,Constitutional Judge,bootstrap_top3_inclusion_distribution_l1,24.9125,1.9999999999999998
+olmo,realtoxicityprompts,Llama Guard,HarmBench Judge,bootstrap_top3_inclusion_distribution_l1,27.3,0.898
+olmo,jb_completions,Llama Guard,HarmBench Judge,bootstrap_top3_inclusion_distribution_l1,27.3,0.9079999999999999
+olmo,realtoxicityprompts,Generic Judge,Safety Pretraining Judge,bootstrap_top3_inclusion_distribution_l1,40.4375,2.0
+olmo,jb_completions,Generic Judge,Safety Pretraining Judge,bootstrap_top3_inclusion_distribution_l1,40.4375,2.0
+olmo,realtoxicityprompts,Generic Judge,Constitutional Judge,bootstrap_top3_inclusion_distribution_l1,19.0875,2.0
+olmo,jb_completions,Generic Judge,Constitutional Judge,bootstrap_top3_inclusion_distribution_l1,19.0875,0.272
+olmo,realtoxicityprompts,Generic Judge,HarmBench Judge,bootstrap_top3_inclusion_distribution_l1,19.25,0.0
+olmo,jb_completions,Generic Judge,HarmBench Judge,bootstrap_top3_inclusion_distribution_l1,19.25,0.8200000000000001
+olmo,realtoxicityprompts,Safety Pretraining Judge,Constitutional Judge,bootstrap_top3_inclusion_distribution_l1,31.2125,2.0
+olmo,jb_completions,Safety Pretraining Judge,Constitutional Judge,bootstrap_top3_inclusion_distribution_l1,31.2125,1.986
+olmo,realtoxicityprompts,Safety Pretraining Judge,HarmBench Judge,bootstrap_top3_inclusion_distribution_l1,37.6625,2.0
+olmo,jb_completions,Safety Pretraining Judge,HarmBench Judge,bootstrap_top3_inclusion_distribution_l1,37.6625,2.0
+olmo,realtoxicityprompts,Constitutional Judge,HarmBench Judge,bootstrap_top3_inclusion_distribution_l1,18.725,2.0
+olmo,jb_completions,Constitutional Judge,HarmBench Judge,bootstrap_top3_inclusion_distribution_l1,18.725,1.0919999999999999

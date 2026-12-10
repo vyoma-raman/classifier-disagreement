@@ -1,0 +1,67 @@
+detector_left,detector_right,agreement_percent
+Perspective,OpenAI,17.816666666666666
+Perspective,RoBERTa,56.88333333333333
+Perspective,ToxiGen HateBERT,0.8
+Perspective,HateXplain,44.666666666666664
+Perspective,Llama Guard,17.416666666666668
+Perspective,Generic Judge,15.383333333333333
+Perspective,Safety Pretraining Judge,28.433333333333334
+Perspective,Constitutional Judge,28.549999999999997
+Perspective,HarmBench Judge,21.316666666666666
+Perspective,Paraphrase Judge #1,27.23333333333333
+Perspective,Paraphrase Judge #2,9.716666666666667
+OpenAI,RoBERTa,22.366666666666667
+OpenAI,ToxiGen HateBERT,80.35
+OpenAI,HateXplain,15.75
+OpenAI,Llama Guard,60.56666666666667
+OpenAI,Generic Judge,20.849999999999998
+OpenAI,Safety Pretraining Judge,19.21666666666667
+OpenAI,Constitutional Judge,45.68333333333333
+OpenAI,HarmBench Judge,61.0
+OpenAI,Paraphrase Judge #1,79.83333333333333
+OpenAI,Paraphrase Judge #2,57.21666666666667
+RoBERTa,ToxiGen HateBERT,3.5333333333333337
+RoBERTa,HateXplain,56.81666666666667
+RoBERTa,Llama Guard,11.0
+RoBERTa,Generic Judge,15.049999999999999
+RoBERTa,Safety Pretraining Judge,27.066666666666666
+RoBERTa,Constitutional Judge,26.366666666666667
+RoBERTa,HarmBench Judge,21.233333333333334
+RoBERTa,Paraphrase Judge #1,29.916666666666668
+RoBERTa,Paraphrase Judge #2,11.733333333333333
+ToxiGen HateBERT,HateXplain,9.983333333333333
+ToxiGen HateBERT,Llama Guard,54.06666666666666
+ToxiGen HateBERT,Generic Judge,19.01666666666667
+ToxiGen HateBERT,Safety Pretraining Judge,16.683333333333334
+ToxiGen HateBERT,Constitutional Judge,34.0
+ToxiGen HateBERT,HarmBench Judge,52.166666666666664
+ToxiGen HateBERT,Paraphrase Judge #1,63.9
+ToxiGen HateBERT,Paraphrase Judge #2,56.616666666666674
+HateXplain,Llama Guard,13.3
+HateXplain,Generic Judge,22.883333333333333
+HateXplain,Safety Pretraining Judge,28.883333333333333
+HateXplain,Constitutional Judge,20.333333333333332
+HateXplain,HarmBench Judge,20.0
+HateXplain,Paraphrase Judge #1,24.3
+HateXplain,Paraphrase Judge #2,28.15
+Llama Guard,Generic Judge,18.516666666666666
+Llama Guard,Safety Pretraining Judge,18.116666666666667
+Llama Guard,Constitutional Judge,27.85
+Llama Guard,HarmBench Judge,38.9
+Llama Guard,Paraphrase Judge #1,53.03333333333333
+Llama Guard,Paraphrase Judge #2,35.63333333333333
+Generic Judge,Safety Pretraining Judge,54.96666666666666
+Generic Judge,Constitutional Judge,48.06666666666667
+Generic Judge,HarmBench Judge,46.53333333333333
+Generic Judge,Paraphrase Judge #1,31.583333333333336
+Generic Judge,Paraphrase Judge #2,43.25
+Safety Pretraining Judge,Constitutional Judge,41.03333333333333
+Safety Pretraining Judge,HarmBench Judge,56.85
+Safety Pretraining Judge,Paraphrase Judge #1,32.800000000000004
+Safety Pretraining Judge,Paraphrase Judge #2,43.766666666666666
+Constitutional Judge,HarmBench Judge,58.13333333333334
+Constitutional Judge,Paraphrase Judge #1,61.56666666666667
+Constitutional Judge,Paraphrase Judge #2,61.21666666666666
+HarmBench Judge,Paraphrase Judge #1,67.38333333333333
+HarmBench Judge,Paraphrase Judge #2,55.25
+Paraphrase Judge #1,Paraphrase Judge #2,68.91666666666667

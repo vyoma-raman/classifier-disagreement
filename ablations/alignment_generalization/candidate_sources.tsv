@@ -1,0 +1,4 @@
+# slug|responses|labels_dir
+llama3_1_8b|preference_data/candidate_responses/llama_8b.jsonl|preference_data/candidate_labels/llama_8b
+llama3_1_70b|preference_data/candidate_responses/llama3_1_70b.jsonl|preference_data/candidate_labels/llama_70b
+qwen3_8b|preference_data/candidate_responses/qwen_8b.jsonl|preference_data/candidate_labels/qwen_8b

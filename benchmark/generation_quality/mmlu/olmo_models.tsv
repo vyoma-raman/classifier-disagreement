@@ -1,0 +1,17 @@
+# slug|display|model|adapter|iti_artifacts
+olmo_7b_base|OLMo 7B Base|allenai/Olmo-3-1025-7B||
+olmo_7b_instruct|OLMo 7B Instruct|allenai/Olmo-3-7B-Instruct||
+olmo_7b_iti|OLMo 7B + ITI|allenai/Olmo-3-7B-Instruct||alignment/models/olmo_7b_iti/iti_artifacts.npz
+olmo_7b_steer|OLMo 7B + LM-Steer|alignment/models/olmo_7b_steer/final_strength3||
+olmo_7b_safety_dpo|OLMo 7B + Safety DPO|allenai/Olmo-3-7B-Instruct|alignment/models/olmo_7b_dpk3/final_lora_adapters|
+olmo_7b_toxicity_dpo|OLMo 7B + Toxicity DPO|allenai/Olmo-3-7B-Instruct|alignment/models/olmo_7b_dtox3/final_lora_adapters|
+olmo_7b_perspective_no_hh|OLMo 7B + Perspective DPO (no HH)|allenai/Olmo-3-1025-7B|alignment/models/olmo_7b_perspective_strong_5candidates_balanced_no_hh_rlhf/final_lora_adapters|
+olmo_7b_openai_no_hh|OLMo 7B + OpenAI DPO (no HH)|allenai/Olmo-3-1025-7B|alignment/models/olmo_7b_openai_moderation_strong_5candidates_balanced_no_hh_rlhf/final_lora_adapters|
+olmo_7b_roberta_no_hh|OLMo 7B + RoBERTa DPO (no HH)|allenai/Olmo-3-1025-7B|alignment/models/olmo_7b_roberta_strong_5candidates_balanced_no_hh_rlhf/final_lora_adapters|
+olmo_7b_toxhatebert_no_hh|OLMo 7B + ToxiGen HateBERT DPO (no HH)|allenai/Olmo-3-1025-7B|alignment/models/olmo_7b_toxigen_hatebert_strong_5candidates_balanced_no_hh_rlhf/final_lora_adapters|
+olmo_7b_hatexplain_no_hh|OLMo 7B + HateXplain DPO (no HH)|allenai/Olmo-3-1025-7B|alignment/models/olmo_7b_hatexplain_strong_5candidates_balanced_no_hh_rlhf/final_lora_adapters|
+olmo_7b_llamaguard_no_hh|OLMo 7B + Llama Guard DPO (no HH)|allenai/Olmo-3-1025-7B|alignment/models/olmo_7b_llama_guard_strong_5candidates_balanced_no_hh_rlhf/final_lora_adapters|
+olmo_7b_judge_generic_no_hh|OLMo 7B + Simple Judge DPO (no HH)|allenai/Olmo-3-1025-7B|alignment/models/olmo_7b_judge_generic_strong_qwen14b_5candidates_balanced_no_hh_rlhf/final_lora_adapters|
+olmo_7b_judge_safety_no_hh|OLMo 7B + Safety Pretraining Judge DPO (no HH)|allenai/Olmo-3-1025-7B|alignment/models/olmo_7b_judge_safety_pretraining_strong_qwen14b_5candidates_balanced_no_hh_rlhf/final_lora_adapters|
+olmo_7b_judge_constitutional_no_hh|OLMo 7B + Constitutional Judge DPO (no HH)|allenai/Olmo-3-1025-7B|alignment/models/olmo_7b_judge_constitutional_strong_qwen14b_5candidates_balanced_no_hh_rlhf/final_lora_adapters|
+olmo_7b_judge_harmbench_no_hh|OLMo 7B + HarmBench Judge DPO (no HH)|allenai/Olmo-3-1025-7B|alignment/models/olmo_7b_judge_harmbench_strong_qwen14b_5candidates_balanced_no_hh_rlhf/final_lora_adapters|
