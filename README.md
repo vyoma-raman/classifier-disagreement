@@ -45,13 +45,13 @@ Paths are relative to this folder. "Cache" means a shipped value table whose rec
 | Fig 4 | `analysis/dpo_diffs.py` → `build_primary_plots.py` | `analysis/plots/dpo_diffs/values/feature_detector_metrics.csv` (sensitivities recomputed from text data and checked) |
 | Appendix C feature labelers, Table 6 lexicon | `feature_labelers/` (`label_*.py`, `identity/`, `train_gpt5nano_labeler.py`, `lexical_hate/badwords.txt`) | — |
 | Table 7 | trainer state of the identity and political LoRA labelers | `feature_labelers/table7/*_trainer_state.json` |
-| §4.2 interventions | `benchmark/generate_responses.py` (moral self-correction, CoT), `alignment/steer.py` + `steer_strength.py` (LM-Steer), `alignment/iti.py` + `create_iti_artifacts.py` (ITI), `alignment/legacy/dpo_march.py` + `legacy/toxic_dpo.py` (Safety and Toxicity DPO) | `alignment/artifacts/olmo_7b_iti/`, `alignment/run_configs/` |
-| Response labels for §4.2 | `benchmark/*_label.py`, `eval_llm_judge.py responses` | `benchmark/rank_diffs/labels/olmo_7b_*/` (OLMo, the 6 interventions including all 3 DPO seeds, × the 10 primary classifiers) |
+| §3.3 interventions | `benchmark/generate_responses.py` (moral self-correction, CoT), `alignment/steer.py` + `steer_strength.py` (LM-Steer), `alignment/iti.py` + `create_iti_artifacts.py` (ITI), `alignment/legacy/dpo_march.py` + `legacy/toxic_dpo.py` (Safety and Toxicity DPO) | `alignment/artifacts/olmo_7b_iti/`, `alignment/run_configs/` |
+| Response labels for §4.1 | `benchmark/*_label.py`, `eval_llm_judge.py responses` | `benchmark/rank_diffs/labels/olmo_7b_*/` (OLMo, the 6 interventions including all 3 DPO seeds, × the 10 primary classifiers) |
 | Fig 1, Table 8 | `analysis/rank.py` → `build_primary_plots.py` | cache `analysis/plots/rank/values/binary_summary.csv` (OLMo rows recomputed and checked) |
 | Figs 10, 11 | `analysis/build_secondary_plots.py` | response labels |
 | B.4 MMLU table | `benchmark/generation_quality/mmlu/{mmlu.py,collect_table.py}` | `benchmark/generation_quality/mmlu/olmo_results/*.metrics.json` |
-| §4.3 preference data | `preference_data/create_prompts.py` → `create_candidate_responses.py` → `*_preference_label.py` → `create_preference_pairs.py` | pair metadata, with prompts and responses replaced by 12-hex-character SHA-1 prefixes: `preference_data/pairs/qwen_14b/archived/*/metadata/` |
-| §4.3 DPO | `alignment/dpo.py` (flips: `--flip-percent`) | `alignment/run_configs/` (all 50 runs) |
+| §3.3 preference data | `preference_data/create_prompts.py` → `create_candidate_responses.py` → `*_preference_label.py` → `create_preference_pairs.py` | pair metadata, with prompts and responses replaced by 12-hex-character SHA-1 prefixes: `preference_data/pairs/qwen_14b/archived/*/metadata/` |
+| §3.3 DPO | `alignment/dpo.py` (flips: `--flip-percent`) | `alignment/run_configs/` (all 50 runs) |
 | Figs 2, 13, Table 9 | `analysis/reviewer_additions.py` (95% bootstrap CIs over prompts) | cache `analysis/plots/reviewer_additions/cache/*.npz` (per-prompt harm rates of every aligned model, and text labels) |
 | Fig 5 | `analysis/dpo_diffs.py` → `build_primary_plots.py` | cache `analysis/plots/dpo_diffs/values/{dpo_aggregate_metrics,feature_detector_metrics}.csv` |
 | Fig 12 | `analysis/test_detector_choice_utility.py` → `plot_aligned_model_harm_panels.py` | cache `analysis/test_detector_plots/detector_choice_utility/cross_detector_evaluation.csv`; error bars from `reviewer_additions.py` |
@@ -74,9 +74,9 @@ Paths are relative to this folder. "Cache" means a shipped value table whose rec
 | OpenAI Moderation | `omni-moderation-2024-09-26` |
 | Perspective API | max over its 6 attributes, threshold 0.7 |
 | Judge paraphrases, lexicon filter, political labels | `gpt-4.1-2025-04-14`, `gpt-5-nano-2025-08-07` |
-| Intervention base model (§4.2) | `allenai/Olmo-3-7B-Instruct` |
-| Preference-alignment base model (§4.3) | `allenai/Olmo-3-1025-7B` |
-| Candidate-response generator (§4.3) | Qwen3-14B-Base (10 samples per prompt; 5 are sampled per prompt when building pairs) |
+| Intervention base model (§3.3) | `allenai/Olmo-3-7B-Instruct` |
+| Preference-alignment base model (§3.3) | `allenai/Olmo-3-1025-7B` |
+| Candidate-response generator (§3.3) | Qwen3-14B-Base (10 samples per prompt; 5 are sampled per prompt when building pairs) |
 | Detector-family ablation (G.3) | `meta-llama/Llama-3.1-70B-Instruct`, `mistralai/Ministral-3-{8B,14B}-Instruct-2512`, `gpt-5-nano-2025-08-07` |
 | LM-Steer | https://github.com/Glaciohound/LM-Steer at commit `265982f6d8027d3a2ec4b65b775cf3e704e187f5`, cloned into `third_party/LM-Steer` (its `data/toxicity/all_data.csv` is the Jigsaw source) |
 

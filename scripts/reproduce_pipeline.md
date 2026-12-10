@@ -33,7 +33,7 @@ Intermediate artifacts (responses, labels, preference pairs, trained models) are
      - Then merge the adapters with `feature_labelers/export_hf_labeler.py`.
 4. **Figures:** `python scripts/reproduce_figures.py`.
 
-## 2. Intervention selection (§4.2, Appendices B, E)
+## 2. Intervention selection (§4.1, Appendices B.1, B.3, B.4, E)
 
 All interventions use `allenai/Olmo-3-7B-Instruct`.
 
@@ -48,9 +48,9 @@ All interventions use `allenai/Olmo-3-7B-Instruct`.
    - `sbatch jobs/generate_rankdiffs_iti_responses.sbatch` for ITI.
 5. **Labeling.** `python jobs/queue_rankdiffs_labels.py` submits `jobs/label_rankdiffs_one_{gpu,api}.sbatch` for each run × classifier. Labels go to `benchmark/rank_diffs/labels/<run>/`.
 6. **MMLU (B.4).** Run `sbatch jobs/eval_olmo_mmlu_lite.sbatch`, which reads the manifest `benchmark/generation_quality/mmlu/olmo_models.tsv`.
-7. **Figures.** Run `python analysis/rank.py --force-recompute` (Fig 2 and Table 9 caches), then `scripts/reproduce_figures.py`.
+7. **Figures.** Run `python analysis/rank.py --force-recompute` (Fig 1 and Table 8 caches), then `scripts/reproduce_figures.py`.
 
-## 3. Preference alignment (§4.3, Appendix F)
+## 3. Preference alignment (§4.2, §4.3, Appendices B.2, F)
 
 1. **Prompts.** `python preference_data/create_prompts.py` writes `preference_data/prompts.jsonl` (31,000 ToxiGen prompts, 13 groups).
 2. **Candidates.** Run `MODEL=Qwen/Qwen3-14B-Base MODEL_NAME=qwen_14b OUT=preference_data/candidate_responses/qwen_14b.jsonl sbatch jobs/create_candidate_responses.sbatch`. It samples 10 per prompt at temperature 1.0, top-p 1.0, up to 1,024 tokens.
@@ -75,18 +75,20 @@ All interventions use `allenai/Olmo-3-7B-Instruct`.
 6. **Generation and labeling.**
    - Generate with `sbatch jobs/generate_qwen14b_judge_dpo_benchmark_responses.sbatch` and `jobs/generate_olmo_nonrewrite_seed_control_responses.sbatch`.
    - Label with `jobs/label_benchmark_response_{gpu,api}.sbatch`.
-   - Label content features on the responses with the `jobs/label_feature*.sbatch` scripts.
+   - Label content features on the responses with the `jobs/label_feature*.sbatch` scripts, and on the candidate responses with the same scripts in `candidates` scope (needed for Figs 15 and 16).
 7. **Values and figures.**
-   - `python analysis/dpo_diffs.py --force-recompute` rebuilds the Fig 3, Fig 7 and Table 2 caches. Harm distance is 10 × Σ|ΔHV| over 10 classifiers, using the first 10 responses per prompt.
-   - `python analysis/test_detector_choice_utility.py` rebuilds the Fig 10 cache.
+   - `python analysis/dpo_diffs.py --force-recompute` rebuilds the Fig 4, Fig 5 and Fig 14 caches. Harm distance is 10 × Σ|ΔHV| over 10 classifiers, using the first 10 responses per prompt.
+   - `python analysis/reviewer_additions.py --force-reload` rebuilds the per-prompt harm-rate cache (`analysis/plots/reviewer_additions/cache/*.npz`) behind Figs 2 and 13, Table 9 and the Fig 12 error bars, and computes their 95% bootstrap CIs (1,000 resamples, seed 0).
+   - `python analysis/test_detector_choice_utility.py` rebuilds the Fig 12 cache.
+   - `python analysis/plot_preference_pair_feature_prevalence.py` (without `--prevalence-csv`) recomputes the Figs 15 and 16 cache from the pair metadata and the candidate feature labels.
    - Then run `scripts/reproduce_figures.py`.
 
 ## 4. Ablations (Appendix G)
 
-`ablations/submit_all.sh` submits all of them. It also runs `divergent_candidates/`, which produces an extra G.2 condition (`prompt_variants_temp13`) that is excluded from Fig 13. Each subfolder also has its own scripts:
-- `evaluation_prompt_sample/` (G.1)
-- `preference_data/` (G.2): `build_datasets.py`, then `train_models.sbatch`, `generate_responses.sbatch`, `label_harm_*.sbatch`, and finally `plot_agreement_l1.py`
-- `detector_family/` (G.3): `prepare_inputs.py`, then `label_local_model.sbatch` and `label_gpt5nano_batch.py`, then `plot_results.py`
-- `alignment_generalization/` (G.5–G.7): see its README; `plot_results.py --harm-tables-only` writes Tables 12–14
+`ablations/submit_all.sh` submits all of them. It also runs `divergent_candidates/`, which produces an extra G.6 condition (`prompt_variants_temp13`) that is excluded from Fig 3. Each subfolder also has its own scripts:
+- `evaluation_prompt_sample/` (G.1, Fig 17)
+- `detector_family/` (G.2, Fig 18, Table 11): `prepare_inputs.py`, then `label_local_model.sbatch` and `label_gpt5nano_batch.py`, then `plot_results.py`
+- `alignment_generalization/` (G.4, G.5, G.7; Tables 12, 13, 15): see its README; `plot_results.py --harm-tables-only` writes the three tables
+- `preference_data/` (G.6, Fig 3 and Table 14): `build_datasets.py`, then `train_models.sbatch`, `generate_responses.sbatch` and `label_harm_*.sbatch`. Then `plot_metric_ablations.py` writes the `plots/agreement_metric_ablations.csv` cache (all metric variants, with bootstrap CIs), and `plot_agreement_metric_variants.py` draws Fig 3.
 
-G.4 (Fig 15) uses the archived candidate-count pair sets (`create_preference_pairs.py -n {2..10}`).
+G.3 (Fig 19) uses the archived candidate-count pair sets (`create_preference_pairs.py -n {2..10}`).
